@@ -23,8 +23,8 @@
 
 ## Before journal submission
 
-- **Acknowledgement:** the paper has no acknowledgements paragraph yet, because the supervisor's name has not been confirmed. Once it is, add before "**Data and code availability.**" in `manuscript_source.md`: "**Acknowledgements.** The author thanks [name] for academic supervision of this project in CSC689, Research Methods in Computer Science, at the Lebanese American University." Then rebuild.
-- **Competing interests:** the author is to confirm the drafted declaration.
+- **Acknowledgement:** added (supervisor Dr. Mohamed K. Watfa, confirmed by the author).
+- **Competing interests:** declaration confirmed by the author.
 
 ## Rebuild
 

@@ -378,6 +378,8 @@ Future work follows directly from the limitations. First, an exposure-sensitive 
 
 **Funding.** This research did not receive any specific grant from funding agencies in the public, commercial, or not-for-profit sectors. The OpenRouter API credits used for the Stage 1 data collection were paid for personally by the author.
 
+**Acknowledgements.** The author would like to thank Dr. Mohamed K. Watfa, Associate Professor of Computer Science at the Lebanese American University, for his academic supervision and guidance throughout the CSC689 research project.
+
 **Data and code availability.** The code, Stage 1 decisions, frozen policies, Stage 2 configuration and preregistered protocol, analysis outputs and figure-generation scripts are publicly available at https://github.com/RabiiDowi/llm-policies-network-diffusion-public. The raw per-run Stage 2 output files (14 files, about 7 GB) are not included because of their size and have not yet been deposited in a public archive; they are retained unchanged by the author, and their SHA-256 checksums are provided in the repository so that any copy can be verified. Every number reported in this paper can be reproduced from the public repository without them; only recomputing the boundary p-value correction and re-running the Stage 2 analysis from individual runs require them.
 
 # Appendix A. Stage 1 materials (verbatim)
