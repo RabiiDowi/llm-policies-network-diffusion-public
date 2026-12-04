@@ -1,0 +1,145 @@
+{
+  "calibration_sha256": null,
+  "code_sha256": "5d342a34610a30ae958cefba710d0b0bf5890c8c36af0916f9eef8d55284b957",
+  "config_sha256": "74e7b24f5c516d47bb9b0a6f35838f436391aacc32086e152879953847b3baf0",
+  "fields": [
+    "run_key",
+    "stage",
+    "layer",
+    "topology",
+    "size",
+    "realization",
+    "replicate",
+    "draw",
+    "placement",
+    "topic",
+    "arm",
+    "family",
+    "model",
+    "prompt",
+    "coalition",
+    "parameter",
+    "reach",
+    "cascade_size",
+    "new_propagation_events",
+    "engage_count",
+    "ignore_count",
+    "max_depth",
+    "mean_depth",
+    "rounds",
+    "truncated",
+    "seed_count",
+    "largest_component"
+  ],
+  "planned_runs": 1560,
+  "policy_digest": "8f8bb14b4fbdccab697dbc0e6d5cd71a659d69cfc57ee906f0149228cb1815e0",
+  "protocol_version": "stage2-v2.0.0",
+  "scenario": {
+    "arms": [
+      {
+        "distribution": "uniform",
+        "family": "lt",
+        "high": 0.5,
+        "id": "lt:uniform[0.2,0.5]",
+        "low": 0.2
+      },
+      {
+        "distribution": "fixed",
+        "family": "lt",
+        "id": "lt:fixed[0.2]",
+        "replicates": [
+          0
+        ],
+        "value": 0.2
+      },
+      {
+        "distribution": "fixed",
+        "family": "lt",
+        "id": "lt:fixed[0.35]",
+        "replicates": [
+          0
+        ],
+        "value": 0.35
+      },
+      {
+        "distribution": "fixed",
+        "family": "lt",
+        "id": "lt:fixed[0.5]",
+        "replicates": [
+          0
+        ],
+        "value": 0.5
+      }
+    ],
+    "bootstrap_cluster": "post",
+    "calibration": "primary",
+    "coalitions": null,
+    "draws": [
+      0
+    ],
+    "interests_per_agent": 1,
+    "kind": "diffusion",
+    "layer": "graph",
+    "name": "lt_grid",
+    "output": "sensitivity/lt_grid/graph.csv",
+    "placements": [
+      "random",
+      "sharer_hub",
+      "sharer_periphery"
+    ],
+    "policy_source": "raw",
+    "realizations": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "replicates": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "seed_fraction": 0.02,
+    "sensitivity": true,
+    "shapley_reference": "non_resharing",
+    "sizes": [
+      200,
+      1000
+    ],
+    "topologies": {
+      "ba": {
+        "attachments": 3
+      },
+      "er": {
+        "mean_degree": 6
+      },
+      "ws": {
+        "degree": 6,
+        "rewiring_probability": 0.1
+      }
+    }
+  }
+}

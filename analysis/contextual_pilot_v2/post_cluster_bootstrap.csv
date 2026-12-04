@@ -1,0 +1,10 @@
+group,value,cluster,samples,ci95_low_pp,ci95_high_pp
+model_name,llama,post,5000,20.63,35.62
+model_name,mistral,post,5000,30.0,55.0
+model_name,qwen,post,5000,33.12,51.88
+role,viewer,post,5000,30.83,57.5
+role,socializer,post,5000,14.17,45.83
+role,sharer,post,5000,9.17,30.83
+role,debater,post,5000,46.67,65.83
+prompt_type,concise,post,5000,22.92,42.5
+prompt_type,detailed,post,5000,34.17,51.25

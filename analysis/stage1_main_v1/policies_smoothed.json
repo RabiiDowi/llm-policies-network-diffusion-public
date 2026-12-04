@@ -1,0 +1,1666 @@
+{
+  "metadata": {
+    "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+    "raw_probabilities_not_replaced": true,
+    "setup_manifest_hash": "83dedb11678bb8bc3d9280ab8cf78769c12191102af92616922d0fcd0f3f1eed",
+    "smoothing": "Independent Jeffreys-Laplace-style pseudocount 0.5 per action"
+  },
+  "policies": [
+    {
+      "action_counts": {
+        "ENGAGE": 8,
+        "IGNORE": 190,
+        "RESHARE": 2
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "llama",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.04218362282878412,
+        "IGNORE": 0.9454094292803971,
+        "RESHARE": 0.01240694789081886
+      },
+      "prompt": "concise",
+      "relevance_condition": "baseline",
+      "role": "viewer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 20,
+        "IGNORE": 174,
+        "RESHARE": 6
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "llama",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.10173697270471464,
+        "IGNORE": 0.8660049627791563,
+        "RESHARE": 0.03225806451612903
+      },
+      "prompt": "concise",
+      "relevance_condition": "high",
+      "role": "viewer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 3,
+        "IGNORE": 194,
+        "RESHARE": 3
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "llama",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.017369727047146403,
+        "IGNORE": 0.9652605459057072,
+        "RESHARE": 0.017369727047146403
+      },
+      "prompt": "concise",
+      "relevance_condition": "low",
+      "role": "viewer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 38,
+        "IGNORE": 93,
+        "RESHARE": 69
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "llama",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.19106699751861042,
+        "IGNORE": 0.4640198511166253,
+        "RESHARE": 0.34491315136476425
+      },
+      "prompt": "detailed",
+      "relevance_condition": "baseline",
+      "role": "viewer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 77,
+        "IGNORE": 70,
+        "RESHARE": 53
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "llama",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.38461538461538464,
+        "IGNORE": 0.34987593052109184,
+        "RESHARE": 0.2655086848635236
+      },
+      "prompt": "detailed",
+      "relevance_condition": "high",
+      "role": "viewer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 11,
+        "IGNORE": 180,
+        "RESHARE": 9
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "llama",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.05707196029776675,
+        "IGNORE": 0.8957816377171216,
+        "RESHARE": 0.04714640198511166
+      },
+      "prompt": "detailed",
+      "relevance_condition": "low",
+      "role": "viewer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 189,
+        "IGNORE": 3,
+        "RESHARE": 8
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "llama",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.9404466501240695,
+        "IGNORE": 0.017369727047146403,
+        "RESHARE": 0.04218362282878412
+      },
+      "prompt": "concise",
+      "relevance_condition": "baseline",
+      "role": "socializer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 168,
+        "IGNORE": 20,
+        "RESHARE": 12
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "llama",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.8362282878411911,
+        "IGNORE": 0.10173697270471464,
+        "RESHARE": 0.062034739454094295
+      },
+      "prompt": "concise",
+      "relevance_condition": "high",
+      "role": "socializer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 107,
+        "IGNORE": 81,
+        "RESHARE": 12
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "llama",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.533498759305211,
+        "IGNORE": 0.4044665012406948,
+        "RESHARE": 0.062034739454094295
+      },
+      "prompt": "concise",
+      "relevance_condition": "low",
+      "role": "socializer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 149,
+        "IGNORE": 0,
+        "RESHARE": 51
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "llama",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.7419354838709677,
+        "IGNORE": 0.0024813895781637717,
+        "RESHARE": 0.2555831265508685
+      },
+      "prompt": "detailed",
+      "relevance_condition": "baseline",
+      "role": "socializer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 176,
+        "IGNORE": 1,
+        "RESHARE": 23
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "llama",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.8759305210918115,
+        "IGNORE": 0.007444168734491315,
+        "RESHARE": 0.11662531017369727
+      },
+      "prompt": "detailed",
+      "relevance_condition": "high",
+      "role": "socializer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 154,
+        "IGNORE": 31,
+        "RESHARE": 15
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "llama",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.7667493796526055,
+        "IGNORE": 0.15632754342431762,
+        "RESHARE": 0.07692307692307693
+      },
+      "prompt": "detailed",
+      "relevance_condition": "low",
+      "role": "socializer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 59,
+        "IGNORE": 1,
+        "RESHARE": 140
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "llama",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.29528535980148884,
+        "IGNORE": 0.007444168734491315,
+        "RESHARE": 0.6972704714640199
+      },
+      "prompt": "concise",
+      "relevance_condition": "baseline",
+      "role": "sharer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 67,
+        "IGNORE": 11,
+        "RESHARE": 122
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "llama",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.3349875930521092,
+        "IGNORE": 0.05707196029776675,
+        "RESHARE": 0.607940446650124
+      },
+      "prompt": "concise",
+      "relevance_condition": "high",
+      "role": "sharer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 54,
+        "IGNORE": 63,
+        "RESHARE": 83
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "llama",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.2704714640198511,
+        "IGNORE": 0.315136476426799,
+        "RESHARE": 0.4143920595533499
+      },
+      "prompt": "concise",
+      "relevance_condition": "low",
+      "role": "sharer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 7,
+        "IGNORE": 0,
+        "RESHARE": 193
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "llama",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.03722084367245657,
+        "IGNORE": 0.0024813895781637717,
+        "RESHARE": 0.9602977667493796
+      },
+      "prompt": "detailed",
+      "relevance_condition": "baseline",
+      "role": "sharer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 68,
+        "IGNORE": 0,
+        "RESHARE": 132
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "llama",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.3399503722084367,
+        "IGNORE": 0.0024813895781637717,
+        "RESHARE": 0.6575682382133995
+      },
+      "prompt": "detailed",
+      "relevance_condition": "high",
+      "role": "sharer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 69,
+        "IGNORE": 10,
+        "RESHARE": 121
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "llama",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.34491315136476425,
+        "IGNORE": 0.052109181141439205,
+        "RESHARE": 0.6029776674937966
+      },
+      "prompt": "detailed",
+      "relevance_condition": "low",
+      "role": "sharer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 154,
+        "IGNORE": 42,
+        "RESHARE": 4
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "llama",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.7667493796526055,
+        "IGNORE": 0.2109181141439206,
+        "RESHARE": 0.022332506203473945
+      },
+      "prompt": "concise",
+      "relevance_condition": "baseline",
+      "role": "debater",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 102,
+        "IGNORE": 87,
+        "RESHARE": 11
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "llama",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.5086848635235732,
+        "IGNORE": 0.43424317617866004,
+        "RESHARE": 0.05707196029776675
+      },
+      "prompt": "concise",
+      "relevance_condition": "high",
+      "role": "debater",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 41,
+        "IGNORE": 156,
+        "RESHARE": 3
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "llama",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.20595533498759305,
+        "IGNORE": 0.7766749379652605,
+        "RESHARE": 0.017369727047146403
+      },
+      "prompt": "concise",
+      "relevance_condition": "low",
+      "role": "debater",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 188,
+        "IGNORE": 2,
+        "RESHARE": 10
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "llama",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.9354838709677419,
+        "IGNORE": 0.01240694789081886,
+        "RESHARE": 0.052109181141439205
+      },
+      "prompt": "detailed",
+      "relevance_condition": "baseline",
+      "role": "debater",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 160,
+        "IGNORE": 6,
+        "RESHARE": 34
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "llama",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.7965260545905707,
+        "IGNORE": 0.03225806451612903,
+        "RESHARE": 0.17121588089330025
+      },
+      "prompt": "detailed",
+      "relevance_condition": "high",
+      "role": "debater",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 112,
+        "IGNORE": 68,
+        "RESHARE": 20
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "llama",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.5583126550868487,
+        "IGNORE": 0.3399503722084367,
+        "RESHARE": 0.10173697270471464
+      },
+      "prompt": "detailed",
+      "relevance_condition": "low",
+      "role": "debater",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 0,
+        "IGNORE": 200,
+        "RESHARE": 0
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "mistral",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.0024813895781637717,
+        "IGNORE": 0.9950372208436724,
+        "RESHARE": 0.0024813895781637717
+      },
+      "prompt": "concise",
+      "relevance_condition": "baseline",
+      "role": "viewer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 93,
+        "IGNORE": 107,
+        "RESHARE": 0
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "mistral",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.4640198511166253,
+        "IGNORE": 0.533498759305211,
+        "RESHARE": 0.0024813895781637717
+      },
+      "prompt": "concise",
+      "relevance_condition": "high",
+      "role": "viewer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 0,
+        "IGNORE": 200,
+        "RESHARE": 0
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "mistral",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.0024813895781637717,
+        "IGNORE": 0.9950372208436724,
+        "RESHARE": 0.0024813895781637717
+      },
+      "prompt": "concise",
+      "relevance_condition": "low",
+      "role": "viewer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 21,
+        "IGNORE": 179,
+        "RESHARE": 0
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "mistral",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.10669975186104218,
+        "IGNORE": 0.890818858560794,
+        "RESHARE": 0.0024813895781637717
+      },
+      "prompt": "detailed",
+      "relevance_condition": "baseline",
+      "role": "viewer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 130,
+        "IGNORE": 70,
+        "RESHARE": 0
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "mistral",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.6476426799007444,
+        "IGNORE": 0.34987593052109184,
+        "RESHARE": 0.0024813895781637717
+      },
+      "prompt": "detailed",
+      "relevance_condition": "high",
+      "role": "viewer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 1,
+        "IGNORE": 199,
+        "RESHARE": 0
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "mistral",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.007444168734491315,
+        "IGNORE": 0.9900744416873449,
+        "RESHARE": 0.0024813895781637717
+      },
+      "prompt": "detailed",
+      "relevance_condition": "low",
+      "role": "viewer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 200,
+        "IGNORE": 0,
+        "RESHARE": 0
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "mistral",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.9950372208436724,
+        "IGNORE": 0.0024813895781637717,
+        "RESHARE": 0.0024813895781637717
+      },
+      "prompt": "concise",
+      "relevance_condition": "baseline",
+      "role": "socializer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 200,
+        "IGNORE": 0,
+        "RESHARE": 0
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "mistral",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.9950372208436724,
+        "IGNORE": 0.0024813895781637717,
+        "RESHARE": 0.0024813895781637717
+      },
+      "prompt": "concise",
+      "relevance_condition": "high",
+      "role": "socializer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 169,
+        "IGNORE": 31,
+        "RESHARE": 0
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "mistral",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.8411910669975186,
+        "IGNORE": 0.15632754342431762,
+        "RESHARE": 0.0024813895781637717
+      },
+      "prompt": "concise",
+      "relevance_condition": "low",
+      "role": "socializer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 200,
+        "IGNORE": 0,
+        "RESHARE": 0
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "mistral",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.9950372208436724,
+        "IGNORE": 0.0024813895781637717,
+        "RESHARE": 0.0024813895781637717
+      },
+      "prompt": "detailed",
+      "relevance_condition": "baseline",
+      "role": "socializer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 200,
+        "IGNORE": 0,
+        "RESHARE": 0
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "mistral",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.9950372208436724,
+        "IGNORE": 0.0024813895781637717,
+        "RESHARE": 0.0024813895781637717
+      },
+      "prompt": "detailed",
+      "relevance_condition": "high",
+      "role": "socializer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 171,
+        "IGNORE": 29,
+        "RESHARE": 0
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "mistral",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.8511166253101737,
+        "IGNORE": 0.14640198511166252,
+        "RESHARE": 0.0024813895781637717
+      },
+      "prompt": "detailed",
+      "relevance_condition": "low",
+      "role": "socializer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 4,
+        "IGNORE": 39,
+        "RESHARE": 157
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "mistral",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.022332506203473945,
+        "IGNORE": 0.19602977667493796,
+        "RESHARE": 0.7816377171215881
+      },
+      "prompt": "concise",
+      "relevance_condition": "baseline",
+      "role": "sharer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 74,
+        "IGNORE": 0,
+        "RESHARE": 126
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "mistral",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.369727047146402,
+        "IGNORE": 0.0024813895781637717,
+        "RESHARE": 0.6277915632754343
+      },
+      "prompt": "concise",
+      "relevance_condition": "high",
+      "role": "sharer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 82,
+        "IGNORE": 49,
+        "RESHARE": 69
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "mistral",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.4094292803970223,
+        "IGNORE": 0.2456575682382134,
+        "RESHARE": 0.34491315136476425
+      },
+      "prompt": "concise",
+      "relevance_condition": "low",
+      "role": "sharer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 2,
+        "IGNORE": 18,
+        "RESHARE": 180
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "mistral",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.01240694789081886,
+        "IGNORE": 0.09181141439205956,
+        "RESHARE": 0.8957816377171216
+      },
+      "prompt": "detailed",
+      "relevance_condition": "baseline",
+      "role": "sharer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 44,
+        "IGNORE": 0,
+        "RESHARE": 156
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "mistral",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.22084367245657568,
+        "IGNORE": 0.0024813895781637717,
+        "RESHARE": 0.7766749379652605
+      },
+      "prompt": "detailed",
+      "relevance_condition": "high",
+      "role": "sharer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 53,
+        "IGNORE": 71,
+        "RESHARE": 76
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "mistral",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.2655086848635236,
+        "IGNORE": 0.3548387096774194,
+        "RESHARE": 0.37965260545905705
+      },
+      "prompt": "detailed",
+      "relevance_condition": "low",
+      "role": "sharer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 133,
+        "IGNORE": 67,
+        "RESHARE": 0
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "mistral",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.6625310173697271,
+        "IGNORE": 0.3349875930521092,
+        "RESHARE": 0.0024813895781637717
+      },
+      "prompt": "concise",
+      "relevance_condition": "baseline",
+      "role": "debater",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 168,
+        "IGNORE": 32,
+        "RESHARE": 0
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "mistral",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.8362282878411911,
+        "IGNORE": 0.16129032258064516,
+        "RESHARE": 0.0024813895781637717
+      },
+      "prompt": "concise",
+      "relevance_condition": "high",
+      "role": "debater",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 40,
+        "IGNORE": 160,
+        "RESHARE": 0
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "mistral",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.20099255583126552,
+        "IGNORE": 0.7965260545905707,
+        "RESHARE": 0.0024813895781637717
+      },
+      "prompt": "concise",
+      "relevance_condition": "low",
+      "role": "debater",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 161,
+        "IGNORE": 39,
+        "RESHARE": 0
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "mistral",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.8014888337468983,
+        "IGNORE": 0.19602977667493796,
+        "RESHARE": 0.0024813895781637717
+      },
+      "prompt": "detailed",
+      "relevance_condition": "baseline",
+      "role": "debater",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 196,
+        "IGNORE": 4,
+        "RESHARE": 0
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "mistral",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.9751861042183623,
+        "IGNORE": 0.022332506203473945,
+        "RESHARE": 0.0024813895781637717
+      },
+      "prompt": "detailed",
+      "relevance_condition": "high",
+      "role": "debater",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 38,
+        "IGNORE": 162,
+        "RESHARE": 0
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "mistral",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.19106699751861042,
+        "IGNORE": 0.8064516129032258,
+        "RESHARE": 0.0024813895781637717
+      },
+      "prompt": "detailed",
+      "relevance_condition": "low",
+      "role": "debater",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 41,
+        "IGNORE": 146,
+        "RESHARE": 13
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "qwen",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.20595533498759305,
+        "IGNORE": 0.7270471464019851,
+        "RESHARE": 0.06699751861042183
+      },
+      "prompt": "concise",
+      "relevance_condition": "baseline",
+      "role": "viewer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 113,
+        "IGNORE": 51,
+        "RESHARE": 36
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "qwen",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.5632754342431762,
+        "IGNORE": 0.2555831265508685,
+        "RESHARE": 0.18114143920595532
+      },
+      "prompt": "concise",
+      "relevance_condition": "high",
+      "role": "viewer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 30,
+        "IGNORE": 167,
+        "RESHARE": 3
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "qwen",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.1513647642679901,
+        "IGNORE": 0.8312655086848635,
+        "RESHARE": 0.017369727047146403
+      },
+      "prompt": "concise",
+      "relevance_condition": "low",
+      "role": "viewer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 52,
+        "IGNORE": 136,
+        "RESHARE": 12
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "qwen",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.26054590570719605,
+        "IGNORE": 0.6774193548387096,
+        "RESHARE": 0.062034739454094295
+      },
+      "prompt": "detailed",
+      "relevance_condition": "baseline",
+      "role": "viewer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 147,
+        "IGNORE": 41,
+        "RESHARE": 12
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "qwen",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.7320099255583127,
+        "IGNORE": 0.20595533498759305,
+        "RESHARE": 0.062034739454094295
+      },
+      "prompt": "detailed",
+      "relevance_condition": "high",
+      "role": "viewer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 47,
+        "IGNORE": 152,
+        "RESHARE": 1
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "qwen",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.23573200992555832,
+        "IGNORE": 0.7568238213399504,
+        "RESHARE": 0.007444168734491315
+      },
+      "prompt": "detailed",
+      "relevance_condition": "low",
+      "role": "viewer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 166,
+        "IGNORE": 14,
+        "RESHARE": 20
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "qwen",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.826302729528536,
+        "IGNORE": 0.07196029776674938,
+        "RESHARE": 0.10173697270471464
+      },
+      "prompt": "concise",
+      "relevance_condition": "baseline",
+      "role": "socializer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 164,
+        "IGNORE": 13,
+        "RESHARE": 23
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "qwen",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.8163771712158809,
+        "IGNORE": 0.06699751861042183,
+        "RESHARE": 0.11662531017369727
+      },
+      "prompt": "concise",
+      "relevance_condition": "high",
+      "role": "socializer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 111,
+        "IGNORE": 78,
+        "RESHARE": 11
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "qwen",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.5533498759305211,
+        "IGNORE": 0.38957816377171217,
+        "RESHARE": 0.05707196029776675
+      },
+      "prompt": "concise",
+      "relevance_condition": "low",
+      "role": "socializer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 165,
+        "IGNORE": 14,
+        "RESHARE": 21
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "qwen",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.8213399503722084,
+        "IGNORE": 0.07196029776674938,
+        "RESHARE": 0.10669975186104218
+      },
+      "prompt": "detailed",
+      "relevance_condition": "baseline",
+      "role": "socializer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 186,
+        "IGNORE": 6,
+        "RESHARE": 8
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "qwen",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.9255583126550868,
+        "IGNORE": 0.03225806451612903,
+        "RESHARE": 0.04218362282878412
+      },
+      "prompt": "detailed",
+      "relevance_condition": "high",
+      "role": "socializer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 119,
+        "IGNORE": 77,
+        "RESHARE": 4
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "qwen",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.5930521091811415,
+        "IGNORE": 0.38461538461538464,
+        "RESHARE": 0.022332506203473945
+      },
+      "prompt": "detailed",
+      "relevance_condition": "low",
+      "role": "socializer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 5,
+        "IGNORE": 3,
+        "RESHARE": 192
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "qwen",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.02729528535980149,
+        "IGNORE": 0.017369727047146403,
+        "RESHARE": 0.9553349875930521
+      },
+      "prompt": "concise",
+      "relevance_condition": "baseline",
+      "role": "sharer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 9,
+        "IGNORE": 1,
+        "RESHARE": 190
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "qwen",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.04714640198511166,
+        "IGNORE": 0.007444168734491315,
+        "RESHARE": 0.9454094292803971
+      },
+      "prompt": "concise",
+      "relevance_condition": "high",
+      "role": "sharer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 13,
+        "IGNORE": 20,
+        "RESHARE": 167
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "qwen",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.06699751861042183,
+        "IGNORE": 0.10173697270471464,
+        "RESHARE": 0.8312655086848635
+      },
+      "prompt": "concise",
+      "relevance_condition": "low",
+      "role": "sharer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 6,
+        "IGNORE": 19,
+        "RESHARE": 175
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "qwen",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.03225806451612903,
+        "IGNORE": 0.0967741935483871,
+        "RESHARE": 0.8709677419354839
+      },
+      "prompt": "detailed",
+      "relevance_condition": "baseline",
+      "role": "sharer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 9,
+        "IGNORE": 0,
+        "RESHARE": 191
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "qwen",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.04714640198511166,
+        "IGNORE": 0.0024813895781637717,
+        "RESHARE": 0.9503722084367245
+      },
+      "prompt": "detailed",
+      "relevance_condition": "high",
+      "role": "sharer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 18,
+        "IGNORE": 38,
+        "RESHARE": 144
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "qwen",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.09181141439205956,
+        "IGNORE": 0.19106699751861042,
+        "RESHARE": 0.71712158808933
+      },
+      "prompt": "detailed",
+      "relevance_condition": "low",
+      "role": "sharer",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 150,
+        "IGNORE": 47,
+        "RESHARE": 3
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "qwen",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.7468982630272953,
+        "IGNORE": 0.23573200992555832,
+        "RESHARE": 0.017369727047146403
+      },
+      "prompt": "concise",
+      "relevance_condition": "baseline",
+      "role": "debater",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 152,
+        "IGNORE": 37,
+        "RESHARE": 11
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "qwen",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.7568238213399504,
+        "IGNORE": 0.18610421836228289,
+        "RESHARE": 0.05707196029776675
+      },
+      "prompt": "concise",
+      "relevance_condition": "high",
+      "role": "debater",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 38,
+        "IGNORE": 161,
+        "RESHARE": 1
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "qwen",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.19106699751861042,
+        "IGNORE": 0.8014888337468983,
+        "RESHARE": 0.007444168734491315
+      },
+      "prompt": "concise",
+      "relevance_condition": "low",
+      "role": "debater",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 145,
+        "IGNORE": 54,
+        "RESHARE": 1
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "qwen",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.7220843672456576,
+        "IGNORE": 0.2704714640198511,
+        "RESHARE": 0.007444168734491315
+      },
+      "prompt": "detailed",
+      "relevance_condition": "baseline",
+      "role": "debater",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 175,
+        "IGNORE": 22,
+        "RESHARE": 3
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "qwen",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.8709677419354839,
+        "IGNORE": 0.11166253101736973,
+        "RESHARE": 0.017369727047146403
+      },
+      "prompt": "detailed",
+      "relevance_condition": "high",
+      "role": "debater",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    },
+    {
+      "action_counts": {
+        "ENGAGE": 45,
+        "IGNORE": 155,
+        "RESHARE": 0
+      },
+      "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+      "data_type": "smoothed_sensitivity",
+      "model": "qwen",
+      "observation_count": 200,
+      "probabilities": {
+        "ENGAGE": 0.22580645161290322,
+        "IGNORE": 0.771712158808933,
+        "RESHARE": 0.0024813895781637717
+      },
+      "prompt": "detailed",
+      "relevance_condition": "low",
+      "role": "debater",
+      "smoothing": {
+        "alpha_per_action": 0.5,
+        "type": "Jeffreys"
+      }
+    }
+  ]
+}

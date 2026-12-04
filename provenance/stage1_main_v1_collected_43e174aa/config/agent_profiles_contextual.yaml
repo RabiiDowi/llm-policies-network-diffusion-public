@@ -1,0 +1,86 @@
+version: context-profiles-v2
+
+# Interest pairs are independent of role. The runner crosses each pair with
+# every configured role, model, and prompt. The pair changes only focal interest.
+interest_labels:
+  books_and_reading: books and reading
+  local_food_businesses: local food businesses
+  university_activities: university activities
+  community_activities: community activities
+  public_spaces: public spaces
+  fitness: fitness
+  photography: photography
+  public_transport: public transport
+  astronomy: astronomy
+  birdwatching: birdwatching
+  board_games: board games
+  classical_music: classical music
+  baking: baking
+  puzzles: puzzles
+  ceramics: ceramics
+  knitting: knitting
+
+# Each replacement and background interest is deliberately outside this post
+# bank's topic taxonomy. The same background and description apply to both
+# members of a pair; only focal_interest versus replacement_interest changes.
+profile_pairs:
+  - pair_id: post_01_pair
+    post_id: 1
+    focal_interest: books_and_reading
+    replacement_interest: astronomy
+    background_interests: [birdwatching, board_games]
+    personal_description: "They enjoy a few hobbies outside social media and use their feed to keep up with nearby happenings."
+  - pair_id: post_02_pair
+    post_id: 2
+    focal_interest: local_food_businesses
+    replacement_interest: classical_music
+    background_interests: [puzzles, knitting]
+    personal_description: "They enjoy a few hobbies outside social media and use their feed to keep up with nearby happenings."
+  - pair_id: post_03_pair
+    post_id: 3
+    focal_interest: university_activities
+    replacement_interest: baking
+    background_interests: [birdwatching, board_games]
+    personal_description: "They enjoy a few hobbies outside social media and use their feed to keep up with nearby happenings."
+  - pair_id: post_04_pair
+    post_id: 4
+    focal_interest: community_activities
+    replacement_interest: astronomy
+    background_interests: [classical_music, puzzles]
+    personal_description: "They enjoy a few hobbies outside social media and use their feed to keep up with nearby happenings."
+  - pair_id: post_05_pair
+    post_id: 5
+    focal_interest: public_spaces
+    replacement_interest: ceramics
+    background_interests: [baking, knitting]
+    personal_description: "They enjoy a few hobbies outside social media and use their feed to keep up with nearby happenings."
+  - pair_id: post_06_pair
+    post_id: 6
+    focal_interest: fitness
+    replacement_interest: birdwatching
+    background_interests: [classical_music, puzzles]
+    personal_description: "They enjoy a few hobbies outside social media and use their feed to keep up with nearby happenings."
+  - pair_id: post_07_pair
+    post_id: 7
+    focal_interest: books_and_reading
+    replacement_interest: baking
+    background_interests: [birdwatching, ceramics]
+    personal_description: "They enjoy a few hobbies outside social media and use their feed to keep up with nearby happenings."
+  - pair_id: post_08_pair
+    post_id: 8
+    focal_interest: photography
+    replacement_interest: astronomy
+    background_interests: [board_games, knitting]
+    personal_description: "They enjoy a few hobbies outside social media and use their feed to keep up with nearby happenings."
+  - pair_id: post_09_pair
+    post_id: 9
+    focal_interest: public_transport
+    replacement_interest: ceramics
+    background_interests: [baking, puzzles]
+    personal_description: "They enjoy a few hobbies outside social media and use their feed to keep up with nearby happenings."
+  - pair_id: post_10_pair
+    post_id: 10
+    focal_interest: local_food_businesses
+    replacement_interest: classical_music
+    background_interests: [birdwatching, knitting]
+    personal_description: "They enjoy a few hobbies outside social media and use their feed to keep up with nearby happenings."

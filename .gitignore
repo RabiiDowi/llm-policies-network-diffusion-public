@@ -1,0 +1,25 @@
+# Secrets and local environment (never commit)
+.env
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Editor / tool state
+.claude/
+.idea/
+.vscode/
+
+# Office lock files and render caches
+~$*
+*.tmp
+
+# Raw Stage 2 run files (~7 GB; archived separately, checksums in docs/stage2_raw_outputs.sha256).
+# Analysis outputs under */analysis/ and the *.manifest.json files stay tracked.
+results/stage2_v2/primary_graph.csv
+results/stage2_v2/primary_policy.csv
+results/stage2_v2/shapley_graph.csv
+results/stage2_v2/shapley_policy.csv
+results/stage2_v2/sensitivity/*/graph.csv
+results/stage2_v2/sensitivity/*/policy.csv
+node_modules/

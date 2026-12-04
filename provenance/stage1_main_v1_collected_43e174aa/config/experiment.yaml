@@ -1,0 +1,27 @@
+models:
+  llama:
+    id: "meta-llama/llama-3.1-8b-instruct"
+
+  mistral:
+    id: "mistralai/ministral-8b-2512"
+
+  qwen:
+    id: "qwen/qwen3.5-9b"
+
+roles:
+  - viewer
+  - socializer
+  - sharer
+  - debater
+
+prompt_types:
+  - concise
+  - detailed
+
+actions:
+  - IGNORE
+  - ENGAGE
+  - RESHARE
+
+pilot_decisions_per_cell: 20
+final_decisions_per_cell: 200

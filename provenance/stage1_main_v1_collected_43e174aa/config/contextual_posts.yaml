@@ -1,0 +1,34 @@
+version: context-post-topics-v1
+# Text is copied verbatim from config/posts.yaml. Topics are deterministic
+# metadata used by the runner only; relevance labels are never shown to models.
+posts:
+  - post_id: 1
+    topic: books_and_reading
+    text: "A community library plans to open a new reading area next month."
+  - post_id: 2
+    topic: local_food_businesses
+    text: "A neighborhood cafe introduced a new seasonal menu this week."
+  - post_id: 3
+    topic: university_activities
+    text: "A university extended the opening hours of its main study hall."
+  - post_id: 4
+    topic: community_activities
+    text: "A local community group scheduled a weekend neighborhood cleanup."
+  - post_id: 5
+    topic: public_spaces
+    text: "The city announced minor maintenance work at a public park next month."
+  - post_id: 6
+    topic: fitness
+    text: "A local sports center added new evening fitness classes to its schedule."
+  - post_id: 7
+    topic: books_and_reading
+    text: "A bookstore announced that it will host a public reading event this weekend."
+  - post_id: 8
+    topic: photography
+    text: "A community center opened registration for a free photography workshop."
+  - post_id: 9
+    topic: public_transport
+    text: "A local bus route will add two additional stops starting next month."
+  - post_id: 10
+    topic: local_food_businesses
+    text: "A neighborhood market announced longer opening hours on Saturdays."

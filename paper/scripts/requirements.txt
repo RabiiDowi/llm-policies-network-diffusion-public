@@ -1,0 +1,4 @@
+# Figure generation (paper/scripts/make_figures.py, presentation/make_topology_figure.py).
+# Verified on 4 Dec 2026: figures regenerate pixel-identical with these pins.
+-r ../../requirements.txt
+matplotlib==3.11.2

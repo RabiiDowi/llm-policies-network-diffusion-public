@@ -1,0 +1,12 @@
+{
+  "name": "llm-diffusion-presentation",
+  "private": true,
+  "description": "Builds LLM_Diffusion_Final_Presentation.pptx from deck_data.json and final_speaking_script.md",
+  "scripts": {
+    "build": "node build_deck.js"
+  },
+  "dependencies": {
+    "jszip": "3.10.2",
+    "pptxgenjs": "4.0.1"
+  }
+}

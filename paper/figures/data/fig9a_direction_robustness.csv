@@ -1,0 +1,8 @@
+scenario,matched,same_sign,ci_width_ratio
+bootstrap_topic_clusters,1404,1.0,1.0
+directed_er,468,0.937,0.19
+interests_2,270,1.0,0.16
+interests_4,270,1.0,0.18
+seed_fraction_0.01,1404,0.984,0.23
+seed_fraction_0.05,1404,0.962,0.12
+smoothed_policies,972,1.0,0.15

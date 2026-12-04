@@ -1,0 +1,10 @@
+group,value,n_high,n_low,high_interaction_pct,low_interaction_pct,high_minus_low_interaction_pp,jsd_high_low_bits
+model_name,llama,160,160,75.0,46.88,28.12,0.0611
+model_name,mistral,160,160,86.25,44.38,41.88,0.1478
+model_name,qwen,160,160,89.38,46.88,42.5,0.1711
+role,viewer,120,120,55.0,10.0,45.0,0.1797
+role,socializer,120,120,95.83,66.67,29.17,0.1144
+role,sharer,120,120,100.0,80.83,19.17,0.1072
+role,debater,120,120,83.33,26.67,56.67,0.2496
+prompt_type,concise,240,240,75.83,43.33,32.5,0.0822
+prompt_type,detailed,240,240,91.25,48.75,42.5,0.1715

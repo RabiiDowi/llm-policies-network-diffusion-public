@@ -1,0 +1,86 @@
+{
+  "api_errors": 0,
+  "attempt_hashes": {
+    "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048": 14431
+  },
+  "attempt_rows": 14431,
+  "audit_caveat": "The pre-execution manifest hash is stale relative to source changes made before execution; the collected dataset is internally consistent and all scenario/prompt hashes match the manifest.",
+  "audit_passed": true,
+  "collected_configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+  "condition_counts": {
+    "baseline": 4800,
+    "high": 4800,
+    "low": 4800
+  },
+  "decision_hashes": {
+    "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048": 14400
+  },
+  "decision_rows": 14400,
+  "duplicate_decision_keys": 0,
+  "exact_scenario_repetition_counts": {
+    "20": 720
+  },
+  "exact_scenarios": 720,
+  "freeze_ready": false,
+  "hash_validation": "No hash was rewritten. Collected rows remain on 43e174...; manifest remains on 83dedb...",
+  "invalid_attempts": 31,
+  "manifest_hashes": {
+    "83dedb11678bb8bc3d9280ab8cf78769c12191102af92616922d0fcd0f3f1eed": 14400
+  },
+  "manifest_prompt_hash_mismatches": 0,
+  "manifest_rows": 14400,
+  "manifest_scenario_keys_matched": 14400,
+  "model_counts": {
+    "llama": 4800,
+    "mistral": 4800,
+    "qwen": 4800
+  },
+  "post_counts": {
+    "1": 1440,
+    "10": 1440,
+    "2": 1440,
+    "3": 1440,
+    "4": 1440,
+    "5": 1440,
+    "6": 1440,
+    "7": 1440,
+    "8": 1440,
+    "9": 1440
+  },
+  "prompt_counts": {
+    "concise": 7200,
+    "detailed": 7200
+  },
+  "repetition_counts": {
+    "1": 720,
+    "10": 720,
+    "11": 720,
+    "12": 720,
+    "13": 720,
+    "14": 720,
+    "15": 720,
+    "16": 720,
+    "17": 720,
+    "18": 720,
+    "19": 720,
+    "2": 720,
+    "20": 720,
+    "3": 720,
+    "4": 720,
+    "5": 720,
+    "6": 720,
+    "7": 720,
+    "8": 720,
+    "9": 720
+  },
+  "role_counts": {
+    "debater": 3600,
+    "sharer": 3600,
+    "socializer": 3600,
+    "viewer": 3600
+  },
+  "setup_manifest_hash": "83dedb11678bb8bc3d9280ab8cf78769c12191102af92616922d0fcd0f3f1eed",
+  "unique_decision_keys": 14400,
+  "valid_attempt_rows": 14400,
+  "zero_frequency_action_cells_model_role_prompt_condition": 31
+}

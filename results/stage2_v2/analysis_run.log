@@ -1,0 +1,282 @@
+{
+  "truncated_runs": 0
+}
+      540.44 real       500.31 user        26.42 sys
+          1057046528  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             1875116  page reclaims
+                1720  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                1267  voluntary context switches
+              319117  involuntary context switches
+       7790469127293  instructions retired
+       1640106752022  cycles elapsed
+          1075680256  peak memory footprint
+PRIMARY EXIT 0
+== smoothed_policies
+{
+  "scenario": "smoothed_policies",
+  "layer": "graph",
+  "rows": 253200,
+  "truncated_runs": 0
+}
+        8.90 real         7.58 user         0.94 sys
+           203980800  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               28013  page reclaims
+                 968  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 848  voluntary context switches
+                3791  involuntary context switches
+         85482252294  instructions retired
+         26618602690  cycles elapsed
+            95078080  peak memory footprint
+EXIT 0
+== ic_grid
+{
+  "scenario": "ic_grid",
+  "layer": "graph",
+  "rows": 6000,
+  "truncated_runs": 0
+}
+        0.66 real         0.52 user         0.07 sys
+           160055296  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               16303  page reclaims
+                 117  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 506  voluntary context switches
+                 142  involuntary context switches
+          5906902899  instructions retired
+          1859984681  cycles elapsed
+            87655616  peak memory footprint
+EXIT 0
+== lt_grid
+{
+  "scenario": "lt_grid",
+  "layer": "graph",
+  "rows": 1560,
+  "truncated_runs": 0
+}
+        0.58 real         0.50 user         0.07 sys
+           177684480  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               17439  page reclaims
+                  57  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  10  voluntary context switches
+                 215  involuntary context switches
+          5659562486  instructions retired
+          1797255815  cycles elapsed
+            88966336  peak memory footprint
+EXIT 0
+== interests_2
+{
+  "scenario": "interests_2",
+  "layer": "graph",
+  "rows": 180000,
+  "truncated_runs": 0
+}
+        3.09 real         2.61 user         0.33 sys
+           187645952  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               26385  page reclaims
+                  48  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   7  voluntary context switches
+                2213  involuntary context switches
+         29248033501  instructions retired
+          9150733349  cycles elapsed
+           103433728  peak memory footprint
+EXIT 0
+== interests_4
+{
+  "scenario": "interests_4",
+  "layer": "graph",
+  "rows": 180000,
+  "truncated_runs": 0
+}
+        3.10 real         2.61 user         0.38 sys
+           213401600  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               27178  page reclaims
+                  48  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   4  voluntary context switches
+                3460  involuntary context switches
+         29690808533  instructions retired
+          9294406595  cycles elapsed
+            98878976  peak memory footprint
+EXIT 0
+== seed_fraction_0.01
+{
+  "scenario": "seed_fraction_0.01",
+  "layer": "graph",
+  "rows": 255600,
+  "truncated_runs": 0
+}
+       11.67 real        10.25 user         1.23 sys
+           196558848  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               27726  page reclaims
+                 115  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   9  voluntary context switches
+                2832  involuntary context switches
+        113263893470  instructions retired
+         35961107640  cycles elapsed
+           106300864  peak memory footprint
+EXIT 0
+== seed_fraction_0.05
+{
+  "scenario": "seed_fraction_0.05",
+  "layer": "graph",
+  "rows": 255600,
+  "truncated_runs": 0
+}
+       11.36 real        10.16 user         1.11 sys
+           204554240  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               22278  page reclaims
+                 122  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 507  voluntary context switches
+                 619  involuntary context switches
+        112714222233  instructions retired
+         35392153257  cycles elapsed
+            89605376  peak memory footprint
+EXIT 0
+== directed_er
+{
+  "scenario": "directed_er",
+  "layer": "graph",
+  "rows": 85200,
+  "truncated_runs": 0
+}
+        3.90 real         3.47 user         0.36 sys
+           172457984  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               18957  page reclaims
+                 118  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 504  voluntary context switches
+                 111  involuntary context switches
+         38218510842  instructions retired
+         12038530164  cycles elapsed
+            76334208  peak memory footprint
+EXIT 0
+== shapley_mean_matched
+{
+  "scenario": "shapley_mean_matched",
+  "layer": "graph",
+  "rows": 691200,
+  "truncated_runs": 0
+}
+        3.95 real         3.44 user         0.47 sys
+           304529408  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               36962  page reclaims
+                  78  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   7  voluntary context switches
+                 709  involuntary context switches
+         42653580555  instructions retired
+         12277046178  cycles elapsed
+           154142016  peak memory footprint
+EXIT 0
+== bootstrap_topic_clusters
+{
+  "scenario": "bootstrap_topic_clusters",
+  "layer": "policy",
+  "rows": 7650000,
+  "truncated_runs": 0
+}
+      463.58 real       424.88 user        27.63 sys
+           955547648  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             1384972  page reclaims
+                 314  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 359  voluntary context switches
+              236890  involuntary context switches
+       6794894761924  instructions retired
+       1410249769768  cycles elapsed
+           790596416  peak memory footprint
+EXIT 0

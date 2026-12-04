@@ -1,0 +1,12 @@
+{
+  "stage1_inputs_unchanged": true,
+  "policy_cells_x_actions": 216,
+  "median_design_effect": 3.7783132530120467,
+  "median_effective_n": 52.93367346938778,
+  "cells_cluster_se_over_2x_naive": 86,
+  "nondegenerate_cells": 179,
+  "reshare_contrasts": 24,
+  "reshare_contrasts_holm_below_0.05": 1,
+  "reshare_contrasts_exactly_zero": 7,
+  "caveat": "10 post clusters: t and bootstrap inference are approximate; exploratory, not preregistered."
+}

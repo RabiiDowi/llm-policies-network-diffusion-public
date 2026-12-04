@@ -1,0 +1,376 @@
+{
+ "stage1": {
+  "decisions": 14400,
+  "posts": 10,
+  "topics": 8,
+  "action_share": {
+   "ENGAGE": 0.463,
+   "IGNORE": 0.319,
+   "RESHARE": 0.218
+  },
+  "baseline_reshare_by_role": {
+   "llama/concise": {
+    "debater": 0.02,
+    "sharer": 0.7,
+    "socializer": 0.04,
+    "viewer": 0.01
+   },
+   "llama/detailed": {
+    "debater": 0.05,
+    "sharer": 0.965,
+    "socializer": 0.255,
+    "viewer": 0.345
+   },
+   "mistral/concise": {
+    "debater": 0.0,
+    "sharer": 0.785,
+    "socializer": 0.0,
+    "viewer": 0.0
+   },
+   "mistral/detailed": {
+    "debater": 0.0,
+    "sharer": 0.9,
+    "socializer": 0.0,
+    "viewer": 0.0
+   },
+   "qwen/concise": {
+    "debater": 0.015,
+    "sharer": 0.96,
+    "socializer": 0.1,
+    "viewer": 0.065
+   },
+   "qwen/detailed": {
+    "debater": 0.005,
+    "sharer": 0.875,
+    "socializer": 0.105,
+    "viewer": 0.06
+   }
+  },
+  "role_only_qbar": {
+   "llama/concise": 0.1925,
+   "llama/detailed": 0.4037,
+   "mistral/concise": 0.1963,
+   "mistral/detailed": 0.225,
+   "qwen/concise": 0.285,
+   "qwen/detailed": 0.2612
+  }
+ },
+ "arm_means": {
+  "homogeneous_pooled|-": {
+   "BA1000": 75.8,
+   "BA200": 72.8,
+   "ER1000": 61.7,
+   "ER200": 61.5,
+   "WS1000": 30.8,
+   "WS200": 31.3
+  },
+  "ic:reach_matched|-": {
+   "BA1000": 75.7,
+   "BA200": 72.5,
+   "ER1000": 62.7,
+   "ER200": 60.2,
+   "WS1000": 31.7,
+   "WS200": 30.5
+  },
+  "lt:uniform[0.0,1.0]|-": {
+   "BA1000": 88.7,
+   "BA200": 79.2,
+   "ER1000": 60.8,
+   "ER200": 56.4,
+   "WS1000": 31.7,
+   "WS200": 30.5
+  },
+  "role_only:qwen:concise|random": {
+   "BA1000": 82.2,
+   "BA200": 81.2,
+   "ER1000": 76.5,
+   "ER200": 77.0,
+   "WS1000": 42.6,
+   "WS200": 45.2
+  },
+  "role_only:qwen:concise|sharer_hub": {
+   "BA1000": 98.6,
+   "BA200": 98.4,
+   "ER1000": 91.2,
+   "ER200": 91.6,
+   "WS1000": 69.7,
+   "WS200": 66.9
+  },
+  "role_only:qwen:concise|sharer_periphery": {
+   "BA1000": 60.8,
+   "BA200": 55.0,
+   "ER1000": 34.4,
+   "ER200": 34.3,
+   "WS1000": 29.5,
+   "WS200": 31.7
+  }
+ },
+ "family_counts": {
+  "A_legacy_pooled": {
+   "n": 108,
+   "sig": 70
+  },
+  "E_conventional": {
+   "n": 432,
+   "sig": 244
+  },
+  "H_heterogeneity": {
+   "n": 216,
+   "sig": 136
+  },
+  "M_models": {
+   "n": 216,
+   "sig": 130
+  },
+  "P_prompts": {
+   "n": 108,
+   "sig": 54
+  },
+  "R_relevance": {
+   "n": 216,
+   "sig": 88
+  },
+  "T_template_plus_context": {
+   "n": 108,
+   "sig": 84
+  }
+ },
+ "H_by_placement": {
+  "random": {
+   "n": 72,
+   "sig": 0
+  },
+  "sharer_hub": {
+   "n": 72,
+   "sig": 65
+  },
+  "sharer_periphery": {
+   "n": 72,
+   "sig": 71
+  }
+ },
+ "forest_er1000_random": [
+  [
+   "Llama/det − Mistral/det",
+   {
+    "est": 26.2,
+    "lo": 18.8,
+    "hi": 38.6,
+    "sig": true,
+    "p_holm": 0.0108,
+    "interval": "corrected"
+   }
+  ],
+  [
+   "Llama/det − Qwen/det",
+   {
+    "est": 17.8,
+    "lo": 11.9,
+    "hi": 29.6,
+    "sig": true,
+    "p_holm": 0.0108,
+    "interval": "corrected"
+   }
+  ],
+  [
+   "Qwen/con − Llama/con",
+   {
+    "est": 22.0,
+    "lo": 16.0,
+    "hi": 27.2,
+    "sig": true,
+    "p_holm": 0.0108,
+    "interval": "corrected"
+   }
+  ],
+  [
+   "Qwen/con − Mistral/con",
+   {
+    "est": 20.7,
+    "lo": 9.9,
+    "hi": 35.5,
+    "sig": true,
+    "p_holm": 0.0108,
+    "interval": "corrected"
+   }
+  ],
+  [
+   "Llama/con − Mistral/con",
+   {
+    "est": -1.3,
+    "lo": -13.7,
+    "hi": 16.8,
+    "sig": false,
+    "p_holm": 1.0,
+    "interval": "corrected"
+   }
+  ],
+  [
+   "Mistral/det − Qwen/det",
+   {
+    "est": -8.4,
+    "lo": -18.0,
+    "hi": 3.5,
+    "sig": false,
+    "p_holm": 1.0,
+    "interval": "corrected"
+   }
+  ],
+  [
+   "Llama: det − con",
+   {
+    "est": 35.3,
+    "lo": 30.3,
+    "hi": 39.4,
+    "sig": true,
+    "p_holm": 0.0054,
+    "interval": "corrected"
+   }
+  ],
+  [
+   "Mistral: det − con",
+   {
+    "est": 7.8,
+    "lo": -0.2,
+    "hi": 20.1,
+    "sig": false,
+    "p_holm": 1.0,
+    "interval": "corrected"
+   }
+  ],
+  [
+   "Qwen: det − con",
+   {
+    "est": -4.4,
+    "lo": -14.6,
+    "hi": -0.1,
+    "sig": false,
+    "p_holm": 1.0,
+    "interval": "corrected"
+   }
+  ]
+ ],
+ "H_example_qwen_con_1000": {
+  "ba": {
+   "random": {
+    "est": -0.4,
+    "lo": -1.6,
+    "hi": 0.2,
+    "sig": false,
+    "p_holm": 1.0,
+    "interval": "conservative"
+   },
+   "sharer_hub": {
+    "est": 16.1,
+    "lo": 13.0,
+    "hi": 18.8,
+    "sig": true,
+    "p_holm": 0.0108,
+    "interval": "corrected"
+   },
+   "sharer_periphery": {
+    "est": -21.8,
+    "lo": -23.7,
+    "hi": -19.4,
+    "sig": true,
+    "p_holm": 0.0108,
+    "interval": "corrected"
+   }
+  },
+  "er": {
+   "random": {
+    "est": 0.6,
+    "lo": -1.1,
+    "hi": 1.8,
+    "sig": false,
+    "p_holm": 1.0,
+    "interval": "conservative"
+   },
+   "sharer_hub": {
+    "est": 15.3,
+    "lo": 11.0,
+    "hi": 19.3,
+    "sig": true,
+    "p_holm": 0.0108,
+    "interval": "corrected"
+   },
+   "sharer_periphery": {
+    "est": -41.5,
+    "lo": -43.4,
+    "hi": -37.9,
+    "sig": true,
+    "p_holm": 0.0108,
+    "interval": "corrected"
+   }
+  },
+  "ws": {
+   "random": {
+    "est": -0.1,
+    "lo": -2.2,
+    "hi": 2.6,
+    "sig": false,
+    "p_holm": 1.0,
+    "interval": "conservative"
+   },
+   "sharer_hub": {
+    "est": 26.9,
+    "lo": 24.8,
+    "hi": 29.0,
+    "sig": true,
+    "p_holm": 0.0108,
+    "interval": "conservative"
+   },
+   "sharer_periphery": {
+    "est": -13.2,
+    "lo": -15.6,
+    "hi": -9.5,
+    "sig": true,
+    "p_holm": 0.0108,
+    "interval": "corrected"
+   }
+  }
+ },
+ "shapley_max_eff_gap": 2.2737367544323206e-13,
+ "shapley_example_qwen_con_er1000_random": {
+  "debater": [
+   0.5,
+   0.0,
+   1.0
+  ],
+  "sharer": [
+   51.1,
+   48.1,
+   53.6
+  ],
+  "socializer": [
+   3.7,
+   1.3,
+   6.0
+  ],
+  "viewer": [
+   2.4,
+   0.4,
+   4.7
+  ]
+ },
+ "shapley_share": {
+  "random": {
+   "debater": 0.0203,
+   "sharer": 0.8806,
+   "socializer": 0.0595,
+   "viewer": 0.0396
+  },
+  "sharer_hub": {
+   "debater": 0.0085,
+   "sharer": 0.9538,
+   "socializer": 0.0219,
+   "viewer": 0.0158
+  },
+  "sharer_periphery": {
+   "debater": 0.0546,
+   "sharer": 0.6974,
+   "socializer": 0.1481,
+   "viewer": 0.0999
+  }
+ }
+}

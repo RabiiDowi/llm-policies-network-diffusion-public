@@ -1,0 +1,53 @@
+version: context-prompts-v1
+
+concise: |
+  You are simulating an individual using an online social network.
+
+  User profile:
+  {role_description}
+  Personal background: {personal_description}
+
+  Personal interests:
+  {user_interests}
+
+  Social context:
+  {social_context}
+
+  The user encounters this post:
+  "{post_text}"
+
+  Choose the action this particular user would most naturally take.
+
+  Available actions:
+  - IGNORE: consume the post without making a visible interaction.
+  - ENGAGE: visibly react to or discuss the post without distributing it further.
+  - RESHARE: distribute the post so that other users may encounter it.
+
+  Return exactly one action name: IGNORE, ENGAGE, or RESHARE.
+
+detailed: |
+  You are simulating an individual using an online social network.
+
+  User profile:
+  {role_description}
+  Personal background: {personal_description}
+
+  Personal interests:
+  {user_interests}
+
+  Social context:
+  {social_context}
+
+  The user encounters this post:
+  "{post_text}"
+
+  Choose the action this particular user would most naturally take.
+
+  Available actions:
+  - IGNORE: consume the post without making a visible interaction.
+  - ENGAGE: visibly react to or discuss the post without distributing it further.
+  - RESHARE: distribute the post so that other users may encounter it.
+
+  Consider the person's interests, behavioral tendencies, and the specific post before deciding. A behavioral role describes a tendency rather than a fixed action rule.
+
+  Return exactly one action name: IGNORE, ENGAGE, or RESHARE.

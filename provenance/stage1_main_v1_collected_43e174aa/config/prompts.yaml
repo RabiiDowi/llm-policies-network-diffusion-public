@@ -1,0 +1,43 @@
+
+concise: |
+  You are simulating a user on an online social network.
+
+  User profile:
+  {role_description}
+
+  The user sees this post:
+  "{post_text}"
+
+  Choose the action this user would most naturally take.
+
+  Available actions:
+  - IGNORE: consume the post without making a visible interaction.
+  - ENGAGE: visibly react to or discuss the post without distributing it further.
+  - RESHARE: distribute the post so that other users may encounter it.
+
+  Return exactly one action name: IGNORE, ENGAGE, or RESHARE.
+
+detailed: |
+  You are simulating a user on an online social network.
+
+  User profile:
+  {role_description}
+
+  The user sees this post:
+  "{post_text}"
+
+  Choose the action this user would most naturally take.
+
+  Available actions:
+  - IGNORE: consume the post without making a visible interaction.
+  - ENGAGE: visibly react to or discuss the post without distributing it further.
+  - RESHARE: distribute the post so that other users may encounter it.
+
+  Consider the user's behavioral profile and the relevance of the
+  specific post when deciding how they would respond.
+
+  Do not assume that a user must always behave the same way because
+  of their profile. Different posts may lead the same user type to
+  different actions.
+
+  Return exactly one action name: IGNORE, ENGAGE, or RESHARE.

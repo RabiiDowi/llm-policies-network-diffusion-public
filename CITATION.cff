@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Who Spreads It, and Where They Sit: LLM-Derived Behavioral Policies in a Preregistered Network Diffusion Experiment"
+type: software
+authors:
+  - family-names: Eldawi
+    given-names: Rabih
+date-released: 2026-12-04
+keywords:
+  - LLM-based social simulation
+  - information diffusion
+  - network science
+  - behavioral heterogeneity
+  - Shapley attribution
+  - uncertainty propagation
+abstract: >-
+  Code, Stage 1 LLM decision data, Stage 2 diffusion analysis outputs and
+  manuscript materials for a two-stage study in which LLM-derived behavioral
+  policies drive a preregistered single-exposure diffusion experiment on
+  Erdős–Rényi, Watts–Strogatz and Barabási–Albert networks.
+  All findings concern simulated LLM-agent behavior.
+# license: to be added after the license is chosen
+# repository-code: to be added once the GitHub repository exists

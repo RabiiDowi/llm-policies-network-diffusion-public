@@ -1,0 +1,165 @@
+protocol:
+  name: stage2-main-information-diffusion
+  version: 1.0.0
+  status: proposed-not-launched
+  stage1_source: analysis/stage1_main_v1/policies_raw.json
+  stage1_smoothed_sensitivity: analysis/stage1_main_v1/policies_smoothed.json
+  stage1_actions: [IGNORE, ENGAGE, RESHARE]
+
+execution:
+  paid_api_calls: false
+  full_experiment_authorized: false
+  max_rounds: 50
+  stopping: [no_new_propagating_nodes, max_rounds]
+
+network:
+  sizes: [200, 1000]
+  realizations_per_topology_size: 20
+  topologies:
+    erdos_renyi_directed:
+      mean_out_degree: 6
+    watts_strogatz_directed:
+      degree: 6
+      rewiring_probability: 0.10
+    barabasi_albert_directed:
+      attachments_per_new_node: 3
+
+seed_protocol:
+  primary_fraction: 0.02
+  minimum_count: 3
+  degree_fraction: 0.50
+  uniform_fraction: 0.50
+  selection: [descending_out_degree_stratum, remaining_uniform_stratum]
+  sensitivity_fractions: [0.01, 0.02, 0.05]
+
+repetition_protocol:
+  diffusion_repetitions_per_realization_post_arm: 10
+  graph_repetitions_per_topology_size: 20
+
+posts:
+  source: config/posts.yaml
+  post_ids: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+
+agents:
+  roles: [viewer, socializer, sharer, debater]
+  models: [llama, mistral, qwen]
+  prompts: [concise, detailed]
+  relevance_conditions: [baseline, high, low]
+
+arms:
+  homogeneous:
+    count: 1
+    probabilities:
+      IGNORE: 0.31881944444444443
+      ENGAGE: 0.4629861111111111
+      RESHARE: 0.21819444444444444
+    source_counts:
+      IGNORE: 4591
+      ENGAGE: 6667
+      RESHARE: 3142
+    total: 14400
+  role_only_llm:
+    count: 6
+  context_aware_llm:
+    count: 12
+  independent_cascade:
+    count: 1
+  linear_threshold:
+    count: 1
+  primary_variant_count: 21
+
+comparators:
+  independent_cascade:
+    primary_edge_probability: 0.05
+    sensitivity_edge_probabilities: [0.02, 0.05, 0.10]
+  linear_threshold:
+    primary_threshold_min: 0.20
+    primary_threshold_max: 0.50
+    primary_distribution: uniform
+    sensitivity_fixed_thresholds: [0.20, 0.35, 0.50]
+    edge_weights: equal_incoming
+
+matrix:
+  topologies: 3
+  sizes: 2
+  realizations_per_topology_size: 20
+  graph_realizations: 120
+  posts: 10
+  repetitions: 10
+  primary_arm_variants: 21
+  primary_run_count: 252000
+
+seed_strategy:
+  base_seed: 20261127
+  graph_seed_formula: "base_seed + topology_index * 100000 + size_index * 10000 + realization_index"
+  seed_set_formula: "100000000 + base_seed + realization_index"
+  assignment_formula: "200000000 + base_seed + realization_index"
+  arm_stream_formula: "300000000 + base_seed + topology_index * 100000 + size_index * 10000 + realization_index * 100 + repetition_index * 10 + arm_index"
+  arm_streams_are_shared_across_posts_when_seed_set_and_graph_match: true
+
+metric_definitions:
+  reach: unique_exposed_nodes_including_seeds
+  cascade_size: unique_active_or_propagating_nodes_including_seeds
+  new_propagation_events: post_seed_actions_or_activations_excluding_initial_seeds
+  depth: shortest_propagation_depth_seeds_at_zero
+  rounds: completed_synchronous_rounds
+
+primary_analysis:
+  primary_outcome: reach
+  secondary_outcomes: [cascade_size, new_propagation_events, max_depth, mean_depth, rounds]
+  paired_effect: "arm_a_metric_minus_arm_b_metric"
+  interval_method: graph_cluster_bootstrap_percentile
+  interval_level: 0.95
+  cluster_unit: graph_realization
+  nested_units: [graph_realization, repetition, post]
+  effect_sizes: [paired_mean_difference, paired_median_difference, paired_ratio_when_defined]
+  multiplicity: [holm, benjamini_hochberg_sensitivity]
+
+comparisons:
+  homogeneous_vs_role_only:
+    primary_family: role_only_model_prompt
+    arms: [homogeneous, role_only_llm]
+  role_only_vs_context_aware:
+    pair_by: [model, prompt, post, graph_realization, repetition]
+  models:
+    pairwise: [llama_vs_mistral, llama_vs_qwen, mistral_vs_qwen]
+  prompts:
+    pair_by: [model, relevance_condition, post, graph_realization, repetition]
+  llm_vs_conventional:
+    conventional: [independent_cascade, linear_threshold]
+    pair_by: [graph_realization, seed_set, post_index, repetition]
+
+sensitivity_analyses:
+  homogeneous_role_stratified:
+    enabled_after_primary: true
+  smoothed_stage1_policies:
+    enabled_after_primary: true
+  ic_parameters:
+    values: [0.02, 0.05, 0.10]
+  lt_parameters:
+    values: [0.20, 0.35, 0.50, uniform_020_050]
+  seed_fractions:
+    values: [0.01, 0.02, 0.05]
+
+q1_relationship:
+  included_in_primary_21_arm_matrix: false
+  direct_reproduction: false
+  adapted_mechanisms: [linear_threshold]
+  conventional_comparators: [independent_cascade, linear_threshold]
+  original_arm: llm_policy_network_adaptation
+
+stage1_constraints:
+  do_not_modify: true
+  raw_empirical_primary: true
+  smoothed_sensitivity_only: true
+
+launch_readiness:
+  network_generators_not_yet_implemented: true
+  main_launch_authorized: false
+  required_signoff:
+    - topology_parameters
+    - seed_procedure
+    - network_realization_count
+    - sensitivity_grid
+    - repetition_count
+    - paired_statistical_plan

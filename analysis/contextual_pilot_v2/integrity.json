@@ -1,0 +1,20 @@
+{
+  "api_error_rate": 0.0,
+  "api_errors": 0,
+  "attempt_rows": 1443,
+  "condition_counts": {
+    "baseline": 480,
+    "high": 480,
+    "low": 480
+  },
+  "config_hash_attempts": {
+    "ea16940c3b8a3b4c90d0a9600a93f4dd7722f41690a95908379692a4e6188270": 1443
+  },
+  "config_hash_decisions": {
+    "ea16940c3b8a3b4c90d0a9600a93f4dd7722f41690a95908379692a4e6188270": 1440
+  },
+  "decision_rows": 1440,
+  "invalid_attempts": 3,
+  "invalid_response_rate": 0.002079002079002079,
+  "unique_decision_keys": 1440
+}

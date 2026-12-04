@@ -1,0 +1,6 @@
+{
+  "scenario": "ic_grid",
+  "layer": "graph",
+  "rows": 6000,
+  "truncated_runs": 0
+}

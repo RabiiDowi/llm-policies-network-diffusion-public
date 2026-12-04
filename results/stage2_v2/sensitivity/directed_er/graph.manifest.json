@@ -1,0 +1,348 @@
+{
+  "calibration_sha256": "b13b959e114a113b5b48896d90b743849c07cb3b1a82bd256665367b49ff08b9",
+  "code_sha256": "5d342a34610a30ae958cefba710d0b0bf5890c8c36af0916f9eef8d55284b957",
+  "config_sha256": "74e7b24f5c516d47bb9b0a6f35838f436391aacc32086e152879953847b3baf0",
+  "fields": [
+    "run_key",
+    "stage",
+    "layer",
+    "topology",
+    "size",
+    "realization",
+    "replicate",
+    "draw",
+    "placement",
+    "topic",
+    "arm",
+    "family",
+    "model",
+    "prompt",
+    "coalition",
+    "parameter",
+    "reach",
+    "cascade_size",
+    "new_propagation_events",
+    "engage_count",
+    "ignore_count",
+    "max_depth",
+    "mean_depth",
+    "rounds",
+    "truncated",
+    "seed_count",
+    "largest_component"
+  ],
+  "planned_runs": 85200,
+  "policy_digest": "8f8bb14b4fbdccab697dbc0e6d5cd71a659d69cfc57ee906f0149228cb1815e0",
+  "protocol_version": "stage2-v2.0.0",
+  "scenario": {
+    "arms": [
+      {
+        "family": "homogeneous_pooled",
+        "id": "homogeneous_pooled"
+      },
+      {
+        "family": "role_only",
+        "id": "role_only:llama:concise",
+        "model": "llama",
+        "prompt": "concise"
+      },
+      {
+        "family": "role_only",
+        "id": "role_only:llama:detailed",
+        "model": "llama",
+        "prompt": "detailed"
+      },
+      {
+        "family": "role_only",
+        "id": "role_only:mistral:concise",
+        "model": "mistral",
+        "prompt": "concise"
+      },
+      {
+        "family": "role_only",
+        "id": "role_only:mistral:detailed",
+        "model": "mistral",
+        "prompt": "detailed"
+      },
+      {
+        "family": "role_only",
+        "id": "role_only:qwen:concise",
+        "model": "qwen",
+        "prompt": "concise"
+      },
+      {
+        "family": "role_only",
+        "id": "role_only:qwen:detailed",
+        "model": "qwen",
+        "prompt": "detailed"
+      },
+      {
+        "family": "uniform_relevance",
+        "id": "uniform_relevance:llama:concise:high",
+        "level": "high",
+        "model": "llama",
+        "prompt": "concise"
+      },
+      {
+        "family": "uniform_relevance",
+        "id": "uniform_relevance:llama:concise:low",
+        "level": "low",
+        "model": "llama",
+        "prompt": "concise"
+      },
+      {
+        "family": "uniform_relevance",
+        "id": "uniform_relevance:llama:detailed:high",
+        "level": "high",
+        "model": "llama",
+        "prompt": "detailed"
+      },
+      {
+        "family": "uniform_relevance",
+        "id": "uniform_relevance:llama:detailed:low",
+        "level": "low",
+        "model": "llama",
+        "prompt": "detailed"
+      },
+      {
+        "family": "uniform_relevance",
+        "id": "uniform_relevance:mistral:concise:high",
+        "level": "high",
+        "model": "mistral",
+        "prompt": "concise"
+      },
+      {
+        "family": "uniform_relevance",
+        "id": "uniform_relevance:mistral:concise:low",
+        "level": "low",
+        "model": "mistral",
+        "prompt": "concise"
+      },
+      {
+        "family": "uniform_relevance",
+        "id": "uniform_relevance:mistral:detailed:high",
+        "level": "high",
+        "model": "mistral",
+        "prompt": "detailed"
+      },
+      {
+        "family": "uniform_relevance",
+        "id": "uniform_relevance:mistral:detailed:low",
+        "level": "low",
+        "model": "mistral",
+        "prompt": "detailed"
+      },
+      {
+        "family": "uniform_relevance",
+        "id": "uniform_relevance:qwen:concise:high",
+        "level": "high",
+        "model": "qwen",
+        "prompt": "concise"
+      },
+      {
+        "family": "uniform_relevance",
+        "id": "uniform_relevance:qwen:concise:low",
+        "level": "low",
+        "model": "qwen",
+        "prompt": "concise"
+      },
+      {
+        "family": "uniform_relevance",
+        "id": "uniform_relevance:qwen:detailed:high",
+        "level": "high",
+        "model": "qwen",
+        "prompt": "detailed"
+      },
+      {
+        "family": "uniform_relevance",
+        "id": "uniform_relevance:qwen:detailed:low",
+        "level": "low",
+        "model": "qwen",
+        "prompt": "detailed"
+      },
+      {
+        "family": "per_agent",
+        "id": "per_agent:llama:concise",
+        "model": "llama",
+        "prompt": "concise"
+      },
+      {
+        "family": "per_agent",
+        "id": "per_agent:llama:detailed",
+        "model": "llama",
+        "prompt": "detailed"
+      },
+      {
+        "family": "per_agent",
+        "id": "per_agent:mistral:concise",
+        "model": "mistral",
+        "prompt": "concise"
+      },
+      {
+        "family": "per_agent",
+        "id": "per_agent:mistral:detailed",
+        "model": "mistral",
+        "prompt": "detailed"
+      },
+      {
+        "family": "per_agent",
+        "id": "per_agent:qwen:concise",
+        "model": "qwen",
+        "prompt": "concise"
+      },
+      {
+        "family": "per_agent",
+        "id": "per_agent:qwen:detailed",
+        "model": "qwen",
+        "prompt": "detailed"
+      },
+      {
+        "family": "matched_role_only",
+        "id": "matched_role_only:llama:concise",
+        "model": "llama",
+        "prompt": "concise"
+      },
+      {
+        "family": "matched_role_only",
+        "id": "matched_role_only:llama:detailed",
+        "model": "llama",
+        "prompt": "detailed"
+      },
+      {
+        "family": "matched_role_only",
+        "id": "matched_role_only:mistral:concise",
+        "model": "mistral",
+        "prompt": "concise"
+      },
+      {
+        "family": "matched_role_only",
+        "id": "matched_role_only:mistral:detailed",
+        "model": "mistral",
+        "prompt": "detailed"
+      },
+      {
+        "family": "matched_role_only",
+        "id": "matched_role_only:qwen:concise",
+        "model": "qwen",
+        "prompt": "concise"
+      },
+      {
+        "family": "matched_role_only",
+        "id": "matched_role_only:qwen:detailed",
+        "model": "qwen",
+        "prompt": "detailed"
+      },
+      {
+        "family": "matched_per_agent",
+        "id": "matched_per_agent:llama:concise",
+        "model": "llama",
+        "prompt": "concise"
+      },
+      {
+        "family": "matched_per_agent",
+        "id": "matched_per_agent:llama:detailed",
+        "model": "llama",
+        "prompt": "detailed"
+      },
+      {
+        "family": "matched_per_agent",
+        "id": "matched_per_agent:mistral:concise",
+        "model": "mistral",
+        "prompt": "concise"
+      },
+      {
+        "family": "matched_per_agent",
+        "id": "matched_per_agent:mistral:detailed",
+        "model": "mistral",
+        "prompt": "detailed"
+      },
+      {
+        "family": "matched_per_agent",
+        "id": "matched_per_agent:qwen:concise",
+        "model": "qwen",
+        "prompt": "concise"
+      },
+      {
+        "family": "matched_per_agent",
+        "id": "matched_per_agent:qwen:detailed",
+        "model": "qwen",
+        "prompt": "detailed"
+      },
+      {
+        "family": "ic",
+        "id": "ic:reach_matched",
+        "probability": "calibrated"
+      },
+      {
+        "distribution": "uniform",
+        "family": "lt",
+        "high": 1.0,
+        "id": "lt:uniform[0.0,1.0]",
+        "low": 0.0
+      }
+    ],
+    "bootstrap_cluster": "post",
+    "calibration": "own",
+    "coalitions": null,
+    "draws": [
+      0
+    ],
+    "interests_per_agent": 1,
+    "kind": "diffusion",
+    "layer": "graph",
+    "name": "directed_er",
+    "output": "sensitivity/directed_er/graph.csv",
+    "placements": [
+      "random",
+      "sharer_hub",
+      "sharer_periphery"
+    ],
+    "policy_source": "raw",
+    "realizations": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "replicates": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "seed_fraction": 0.02,
+    "sensitivity": true,
+    "shapley_reference": "non_resharing",
+    "sizes": [
+      200,
+      1000
+    ],
+    "topologies": {
+      "er_directed": {
+        "mean_out_degree": 6
+      }
+    }
+  }
+}

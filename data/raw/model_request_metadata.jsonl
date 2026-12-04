@@ -1,0 +1,543 @@
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:33:54.197103+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:33:55.022054+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:33:56.037577+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:33:57.356485+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:33:58.271195+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:33:59.266806+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:00.224310+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:00.770598+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:01.347297+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:01.858565+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:02.431112+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:03.329194+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:04.023668+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:04.726973+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:05.210597+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:05.658765+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:06.464732+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:07.594013+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:08.105926+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:09.126698+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:09.650419+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:10.152340+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:10.763766+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:11.380978+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:12.583456+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:13.116513+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:14.044991+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:15.018034+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:15.505452+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:15.980361+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:16.499982+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:17.192935+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:17.749164+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:18.448806+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:19.059038+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:19.598666+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:20.317657+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:20.824204+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:21.604704+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:22.544607+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:23.066718+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:23.535503+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:23.974068+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:24.693608+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:25.156809+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:25.745244+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:26.436012+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:27.047669+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:27.665152+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:28.271993+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:28.890559+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:29.501106+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:30.223984+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:30.836213+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:31.552178+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:32.170446+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:32.808638+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:33.293563+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:34.234476+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:34.933712+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:35.583087+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:36.092666+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:36.675849+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:37.402697+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:37.986287+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:38.518492+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:39.440398+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:40.055153+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:40.975776+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:41.450586+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:41.997147+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:42.615255+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:43.229391+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:43.907407+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:44.412396+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:45.070781+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:45.787570+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:46.710678+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:47.324883+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:47.860678+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:48.346562+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:48.982924+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-18T10:34:49.555656+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:34:50.188881+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:34:50.684821+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:34:51.107569+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:34:51.523086+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:34:52.548039+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:34:52.988428+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:34:53.368981+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:34:53.844177+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:34:54.287905+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:34:54.639474+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:34:55.105544+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:34:55.453239+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:34:55.931392+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:34:56.333480+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:34:56.744694+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:34:57.257985+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:34:57.974376+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:34:58.689377+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:34:59.204362+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:34:59.611087+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:00.019344+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:00.431496+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:00.944536+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:01.353366+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:01.863016+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:02.274326+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:02.889474+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:03.299268+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:03.708714+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:04.118575+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:04.528997+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:04.937487+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:05.353983+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:05.773415+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:06.267456+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:06.777564+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:07.190907+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:07.599895+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:08.023373+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:08.415691+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:09.143574+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:10.159344+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:10.564899+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:10.976556+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:11.387404+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:13.846555+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:14.267806+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:14.765373+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:15.114597+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:15.537455+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:16.021672+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:16.338976+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:16.818479+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:17.206769+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:17.592798+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:18.454692+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:18.860283+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:19.269059+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:19.647205+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:20.015310+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:20.373221+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:20.706538+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:21.050973+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:22.345380+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:22.859105+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:23.468591+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:23.883039+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:24.494378+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:24.905838+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:26.646148+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:26.966652+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:27.768957+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:28.124012+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:28.591827+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:28.981457+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:29.528002+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:29.885444+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:30.331962+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:30.741375+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-18T10:35:31.153760+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:35:31.664338+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:35:32.995722+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:35:43.706608+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:35:54.502310+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:35:55.011286+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:35:55.560758+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:35:56.993631+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:35:57.193734+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:35:57.776938+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:35:58.096472+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:35:58.593651+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:35:58.817267+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:35:59.523226+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:00.242474+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:01.258355+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:01.440553+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:01.875272+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:02.793989+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:04.880044+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:05.094304+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:05.527237+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:05.722310+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:06.224429+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:06.554072+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:07.254411+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:07.609800+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:07.819244+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:09.757803+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:10.267672+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:10.781391+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:11.190681+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:11.767483+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:12.624845+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:13.252460+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:13.905677+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:14.772730+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:15.512705+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:15.902088+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:16.689423+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:16.885089+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:18.184529+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:18.402104+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:19.381881+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:19.996576+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:20.608930+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:21.183494+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:21.388972+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:21.603042+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:32.015866+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:32.228168+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:32.797544+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:33.006677+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:33.202997+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:34.026873+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:34.845837+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:35.255472+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:35.472550+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:35.765123+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:36.280012+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:37.405160+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:37.847292+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:38.424447+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:38.840792+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:39.455154+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:40.067086+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:40.376115+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:41.015354+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:41.550733+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:41.910283+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:42.987795+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:43.729461+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:43.938409+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:44.159231+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:44.362503+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:44.546900+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:44.979479+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:45.700017+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:46.296696+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:46.763174+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-18T10:36:47.131557+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:12:53.754718+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:21.658587+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:22.242772+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:22.493693+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:22.646598+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:22.951325+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:23.155588+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:23.364276+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:23.538111+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:23.688913+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:23.910442+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:24.111296+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:24.284823+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:24.438912+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:24.607620+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:24.783233+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:24.956662+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:25.103853+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:25.287853+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:25.490787+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:25.685295+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:25.845644+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:26.005257+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:26.164499+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:26.326764+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:26.744059+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:26.916003+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:27.073590+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:27.221781+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:27.370068+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:27.534196+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:27.744875+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:27.916915+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:28.069557+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:28.222417+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:28.402805+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:28.578597+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:28.737477+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:28.893869+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:29.044602+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:29.196982+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:29.373426+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:29.546898+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:29.689532+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:29.857244+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:30.032400+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:30.206457+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:30.366452+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:30.514531+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:30.687212+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:30.837057+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:30.988605+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:31.140697+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:31.293044+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:31.455302+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:31.636744+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:31.962096+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:32.122322+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:32.293261+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:32.449905+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:32.656409+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:32.834074+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:33.018740+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:33.184561+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:33.335048+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:33.487329+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:33.655853+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:34.012022+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:34.220262+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:34.422814+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:34.598066+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:34.790739+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:34.972740+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:35.161332+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:35.317078+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:35.493758+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:35.742030+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:35.900829+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:36.049353+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:36.211239+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:36.370431+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:36.521775+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:36.665722+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:36.852575+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:37.012726+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:37.162322+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:37.314647+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:37.499716+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:37.660481+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:37.815863+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:37.969351+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:38.117768+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:38.276638+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:38.446588+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:38.620043+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:38.769539+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:38.935383+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:39.086304+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:39.263007+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-20T08:20:39.428381+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:20:39.687595+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:20:40.200250+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:20:40.602595+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:20:41.181128+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:20:41.795475+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:20:42.304853+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:20:42.816888+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:20:43.203155+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:20:43.660250+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:20:44.021593+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:20:44.390945+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:20:44.769248+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:20:45.145656+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:20:45.545995+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:20:46.096311+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:20:46.617333+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:20:48.862076+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:20:49.218268+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:20:49.681733+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:20:50.089774+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:20:50.597120+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:20:51.012702+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:20:51.338487+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:20:51.718375+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:20:52.056027+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:20:52.442790+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:20:53.060466+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:20:53.407277+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:20:53.777649+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:20:54.186161+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:20:54.548894+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:20:54.905723+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:20:55.314078+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:20:55.723103+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:20:56.097637+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:20:56.410337+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:20:56.746399+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:20:57.310354+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:20:57.767842+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:20:58.180119+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:20:58.582853+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:20:59.000199+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:20:59.512591+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:20:59.921137+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:00.246932+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:00.615366+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:01.049832+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:01.547867+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:01.896196+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:02.276788+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:02.618040+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:02.998550+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:03.300609+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:03.651170+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:03.996275+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:04.425167+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:04.833315+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:05.246613+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:05.653220+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:05.970003+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:06.373426+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:06.782820+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:07.294014+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:07.702431+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:08.128798+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:08.514324+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:09.574029+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:09.956914+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:10.587929+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:11.079155+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:11.464995+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:11.825593+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:12.208321+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:13.028743+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:13.437312+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:13.847994+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:14.262309+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:14.667921+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:15.011864+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:15.691446+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:16.101617+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:16.510202+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:17.226870+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:17.632246+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:18.046836+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:18.422786+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:19.093593+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:19.477295+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:19.889820+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:20.232630+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:20.566316+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:20.936313+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:21.338348+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:21.685147+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:22.036607+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:22.357305+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:22.670877+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:23.019148+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:23.377719+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:23.756846+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:24.083143+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:24.427819+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:24.777188+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:25.128005+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:25.466261+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:25.905139+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:26.336746+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:26.750794+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:27.159397+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:27.674768+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:28.082617+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:28.413966+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:28.798712+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:29.309941+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:29.720033+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:30.129602+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:30.540178+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:30.862738+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:31.211865+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:31.562515+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:31.968520+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:32.338573+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:32.683262+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:33.036013+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:33.358335+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:33.694189+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:34.044662+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:34.380905+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:34.756714+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:35.552456+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:36.032899+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:36.352989+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:36.676829+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:37.050845+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:37.402637+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:37.795199+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:38.124873+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:38.465147+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:38.815008+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:39.167877+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:39.509872+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:39.827677+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:40.169701+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:40.539636+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:40.905692+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:41.259865+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:41.601633+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:41.909765+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:42.209877+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-20T08:21:42.691223+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:21:43.033614+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:21:44.976915+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:21:45.464084+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:21:46.002241+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:21:46.472336+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:21:46.919558+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:21:47.947372+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:21:48.389337+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:21:48.673272+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:21:49.276962+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:21:49.890984+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:21:50.913428+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:21:51.353820+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:21:51.835759+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:21:52.347825+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:21:52.552658+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:21:52.984159+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:21:53.171851+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:21:53.728972+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:21:54.174478+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:21:54.359947+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:21:54.562500+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:21:55.101307+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:21:55.541405+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:21:55.946530+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:21:56.207624+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:21:56.550154+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:21:56.973923+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:21:57.455981+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:21:58.083657+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:21:58.565050+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:21:59.003957+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:21:59.518684+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:22:00.027260+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:22:00.541606+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:22:00.948325+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:22:01.337972+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:22:01.687161+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:22:02.160464+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:22:02.502088+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:22:02.895133+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:22:03.302285+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:22:03.519724+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:22:03.899184+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:22:04.431786+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:22:04.605083+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:22:04.797070+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:22:05.471610+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:22:05.861706+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-20T08:22:06.277363+00:00"}

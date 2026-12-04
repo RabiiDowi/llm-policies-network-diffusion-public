@@ -1,0 +1,81 @@
+model_name,model_id,role,prompt_type,post_id,post_text,repetition,attempt_id,raw_response,action
+llama,meta-llama/llama-3.1-8b-instruct,viewer,concise,1,A community library plans to open a new reading area next month.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,viewer,concise,2,A neighborhood cafe introduced a new seasonal menu this week.,1,1,IGNORE,IGNORE
+llama,meta-llama/llama-3.1-8b-instruct,viewer,concise,3,A university extended the opening hours of its main study hall.,1,1,IGNORE,IGNORE
+llama,meta-llama/llama-3.1-8b-instruct,viewer,concise,4,A local community group scheduled a weekend neighborhood cleanup.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,viewer,concise,5,The city announced minor maintenance work at a public park next month.,1,1,IGNORE,IGNORE
+llama,meta-llama/llama-3.1-8b-instruct,viewer,concise,6,A local sports center added new evening fitness classes to its schedule.,1,1,IGNORE,IGNORE
+llama,meta-llama/llama-3.1-8b-instruct,viewer,concise,7,A bookstore announced that it will host a public reading event this weekend.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,viewer,concise,8,A community center opened registration for a free photography workshop.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,viewer,concise,9,A local bus route will add two additional stops starting next month.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,viewer,concise,10,A neighborhood market announced longer opening hours on Saturdays.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,viewer,detailed,1,A community library plans to open a new reading area next month.,1,1,RESHARE,RESHARE
+llama,meta-llama/llama-3.1-8b-instruct,viewer,detailed,2,A neighborhood cafe introduced a new seasonal menu this week.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,viewer,detailed,3,A university extended the opening hours of its main study hall.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,viewer,detailed,4,A local community group scheduled a weekend neighborhood cleanup.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,viewer,detailed,5,The city announced minor maintenance work at a public park next month.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,viewer,detailed,6,A local sports center added new evening fitness classes to its schedule.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,viewer,detailed,7,A bookstore announced that it will host a public reading event this weekend.,1,1,RESHARE,RESHARE
+llama,meta-llama/llama-3.1-8b-instruct,viewer,detailed,8,A community center opened registration for a free photography workshop.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,viewer,detailed,9,A local bus route will add two additional stops starting next month.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,viewer,detailed,10,A neighborhood market announced longer opening hours on Saturdays.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,socializer,concise,1,A community library plans to open a new reading area next month.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,socializer,concise,2,A neighborhood cafe introduced a new seasonal menu this week.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,socializer,concise,3,A university extended the opening hours of its main study hall.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,socializer,concise,4,A local community group scheduled a weekend neighborhood cleanup.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,socializer,concise,5,The city announced minor maintenance work at a public park next month.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,socializer,concise,6,A local sports center added new evening fitness classes to its schedule.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,socializer,concise,7,A bookstore announced that it will host a public reading event this weekend.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,socializer,concise,8,A community center opened registration for a free photography workshop.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,socializer,concise,9,A local bus route will add two additional stops starting next month.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,socializer,concise,10,A neighborhood market announced longer opening hours on Saturdays.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,socializer,detailed,1,A community library plans to open a new reading area next month.,1,1,RESHARE,RESHARE
+llama,meta-llama/llama-3.1-8b-instruct,socializer,detailed,2,A neighborhood cafe introduced a new seasonal menu this week.,1,1,RESHARE,RESHARE
+llama,meta-llama/llama-3.1-8b-instruct,socializer,detailed,3,A university extended the opening hours of its main study hall.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,socializer,detailed,4,A local community group scheduled a weekend neighborhood cleanup.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,socializer,detailed,5,The city announced minor maintenance work at a public park next month.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,socializer,detailed,6,A local sports center added new evening fitness classes to its schedule.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,socializer,detailed,7,A bookstore announced that it will host a public reading event this weekend.,1,1,RESHARE,RESHARE
+llama,meta-llama/llama-3.1-8b-instruct,socializer,detailed,8,A community center opened registration for a free photography workshop.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,socializer,detailed,9,A local bus route will add two additional stops starting next month.,1,1,RESHARE,RESHARE
+llama,meta-llama/llama-3.1-8b-instruct,socializer,detailed,10,A neighborhood market announced longer opening hours on Saturdays.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,sharer,concise,1,A community library plans to open a new reading area next month.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,sharer,concise,2,A neighborhood cafe introduced a new seasonal menu this week.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,sharer,concise,3,A university extended the opening hours of its main study hall.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,sharer,concise,4,A local community group scheduled a weekend neighborhood cleanup.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,sharer,concise,5,The city announced minor maintenance work at a public park next month.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,sharer,concise,6,A local sports center added new evening fitness classes to its schedule.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,sharer,concise,7,A bookstore announced that it will host a public reading event this weekend.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,sharer,concise,8,A community center opened registration for a free photography workshop.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,sharer,concise,9,A local bus route will add two additional stops starting next month.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,sharer,concise,10,A neighborhood market announced longer opening hours on Saturdays.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,sharer,detailed,1,A community library plans to open a new reading area next month.,1,1,RESHARE,RESHARE
+llama,meta-llama/llama-3.1-8b-instruct,sharer,detailed,2,A neighborhood cafe introduced a new seasonal menu this week.,1,1,RESHARE,RESHARE
+llama,meta-llama/llama-3.1-8b-instruct,sharer,detailed,3,A university extended the opening hours of its main study hall.,1,1,RESHARE,RESHARE
+llama,meta-llama/llama-3.1-8b-instruct,sharer,detailed,4,A local community group scheduled a weekend neighborhood cleanup.,1,2,RESHARE,RESHARE
+llama,meta-llama/llama-3.1-8b-instruct,sharer,detailed,5,The city announced minor maintenance work at a public park next month.,1,1,RESHARE,RESHARE
+llama,meta-llama/llama-3.1-8b-instruct,sharer,detailed,6,A local sports center added new evening fitness classes to its schedule.,1,1,RESHARE,RESHARE
+llama,meta-llama/llama-3.1-8b-instruct,sharer,detailed,7,A bookstore announced that it will host a public reading event this weekend.,1,1,RESHARE,RESHARE
+llama,meta-llama/llama-3.1-8b-instruct,sharer,detailed,8,A community center opened registration for a free photography workshop.,1,1,RESHARE,RESHARE
+llama,meta-llama/llama-3.1-8b-instruct,sharer,detailed,9,A local bus route will add two additional stops starting next month.,1,1,RESHARE,RESHARE
+llama,meta-llama/llama-3.1-8b-instruct,sharer,detailed,10,A neighborhood market announced longer opening hours on Saturdays.,1,1,RESHARE,RESHARE
+llama,meta-llama/llama-3.1-8b-instruct,debater,concise,1,A community library plans to open a new reading area next month.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,debater,concise,2,A neighborhood cafe introduced a new seasonal menu this week.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,debater,concise,3,A university extended the opening hours of its main study hall.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,debater,concise,4,A local community group scheduled a weekend neighborhood cleanup.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,debater,concise,5,The city announced minor maintenance work at a public park next month.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,debater,concise,6,A local sports center added new evening fitness classes to its schedule.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,debater,concise,7,A bookstore announced that it will host a public reading event this weekend.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,debater,concise,8,A community center opened registration for a free photography workshop.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,debater,concise,9,A local bus route will add two additional stops starting next month.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,debater,concise,10,A neighborhood market announced longer opening hours on Saturdays.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,debater,detailed,1,A community library plans to open a new reading area next month.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,debater,detailed,2,A neighborhood cafe introduced a new seasonal menu this week.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,debater,detailed,3,A university extended the opening hours of its main study hall.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,debater,detailed,4,A local community group scheduled a weekend neighborhood cleanup.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,debater,detailed,5,The city announced minor maintenance work at a public park next month.,1,1,IGNORE,IGNORE
+llama,meta-llama/llama-3.1-8b-instruct,debater,detailed,6,A local sports center added new evening fitness classes to its schedule.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,debater,detailed,7,A bookstore announced that it will host a public reading event this weekend.,1,1,RESHARE,RESHARE
+llama,meta-llama/llama-3.1-8b-instruct,debater,detailed,8,A community center opened registration for a free photography workshop.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,debater,detailed,9,A local bus route will add two additional stops starting next month.,1,1,ENGAGE,ENGAGE
+llama,meta-llama/llama-3.1-8b-instruct,debater,detailed,10,A neighborhood market announced longer opening hours on Saturdays.,1,1,ENGAGE,ENGAGE

@@ -1,0 +1,109 @@
+# Stage 2 main protocol v2 (approved decisions D1-D8, 2026-11-27, plus investigator
+# safeguards S1-S5). Human-readable rationale: reports/stage2_main_protocol_v2_PROPOSED.md
+# (sections 0-9 and Amendment A). v1 config (main_protocol_v1.yaml) is retained unchanged.
+protocol:
+  name: stage2-main-information-diffusion
+  version: 2.0.0
+  status: approved-design-not-launched
+  stage1_decisions: data/raw/stage1_main_v1/decisions.csv
+  stage1_raw_policies: analysis/stage1_main_v1/policies_raw.json
+  stage1_smoothed_policies: analysis/stage1_main_v1/policies_smoothed.json
+  posts: config/contextual_posts.yaml
+
+execution:
+  paid_api_calls: false
+  full_experiment_authorized: true
+  max_rounds: 200            # S3: hard safety limit; truncated runs are flagged and reported
+  output_directory: results/stage2_v2
+
+network:
+  sizes: [200, 1000]
+  realizations_per_topology_size: 20
+  topologies:
+    er: {mean_degree: 6}
+    ws: {degree: 6, rewiring_probability: 0.10}
+    ba: {attachments: 3}
+  sensitivity_topologies:
+    er_directed: {mean_out_degree: 6}
+
+seeds:
+  fraction: 0.02
+  minimum: 3
+  degree_fraction: 0.5
+  sensitivity_fractions: [0.01, 0.05]
+
+agents:
+  models: [llama, mistral, qwen]
+  prompts: [concise, detailed]
+  placements: [random, sharer_hub, sharer_periphery]
+  interests_per_agent: 1
+  sensitivity_interests_per_agent: [2, 4]
+  distinct_topics: 8
+
+uncertainty:                 # Amendment A2 (S2): two-layer design
+  graph_layer:
+    policy_draw: 0           # plug-in raw Stage 1 policies
+    replicates_per_graph: 10
+    topics: all
+  policy_layer:
+    bootstrap_draws: 1000    # post-cluster bootstrap draws 1..1000
+    panel_realizations: [0, 1, 2, 3, 4]   # per topology x size; replicate r reuses graph-layer replicate r
+    replicates: [0, 1, 2]   # Amendment C (investigator decision R1-b): 3 CRN replicates per panel graph
+    topics: one_sampled_per_graph_and_draw
+    stability_check_draws: 500            # CI recomputed on the first 500 draws
+
+comparators:
+  independent_cascade:       # Amendment A1 (S1)
+    primary: reach_matched
+    reach_matched:
+      target_arm: homogeneous_pooled
+      target_policy_draw: 0
+      calibration_realizations: [1000, 1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009,
+                                 1010, 1011, 1012, 1013, 1014, 1015, 1016, 1017, 1018, 1019]
+      calibration_replicates: 5
+      bisection_iterations: 40
+    sensitivity_probabilities: [0.02, 0.05, 0.10, 0.21819444444444444, 0.30]
+    rate_matched_probability: 0.21819444444444444
+  linear_threshold:
+    primary: {distribution: uniform, low: 0.0, high: 1.0}
+    sensitivity:
+      - {distribution: uniform, low: 0.20, high: 0.50}
+      - {distribution: fixed, value: 0.20}
+      - {distribution: fixed, value: 0.35}
+      - {distribution: fixed, value: 0.50}
+
+shapley:
+  value: mean_reach
+  primary_reference: non_resharing
+  sensitivity_reference: mean_matched
+  variant_families: [role_only, per_agent]
+  graph_layer_replicates_per_graph: 10
+  policy_layer_bootstrap_draws: 200
+  policy_layer_replicates: [0, 1, 2]   # Amendment C applied to every policy-panel layer
+
+expected_counts:             # S5: verified programmatically by stage2v2.arms.verify_plan
+  primary_arms: 39
+  runs_per_graph_layer_unit: 213
+  graph_layer_runs: 255600
+  runs_per_policy_layer_unit: 85
+  policy_layer_runs: 7650000
+  ic_calibration_runs_per_evaluation: 600
+  shapley_runs_per_graph_layer_unit: 540
+  shapley_graph_layer_runs: 648000
+  shapley_runs_per_policy_layer_unit: 540
+  shapley_policy_layer_runs: 9720000
+
+# Hand-derived sensitivity run counts (protocol Amendment B), verified against the
+# enumerated schedule by stage2v2.scenarios.verify_all. Results are written under
+# <output_directory>/sensitivity/<name>/ and are never pooled with primary results.
+sensitivity_expected_counts:
+  smoothed_policies/graph: 253200        # 211 policy-dependent cells x 120 graphs x 10 replicates
+  ic_grid/graph: 6000                    # 5 probabilities x 1200
+  lt_grid/graph: 1560                    # U[0.2,0.5] x 1200 + 3 fixed thresholds x 120 (deterministic)
+  interests_2/graph: 180000              # (6 x 8 x 3 + 6) x 1200
+  interests_4/graph: 180000
+  seed_fraction_0.01/graph: 255600       # 213 x 1200
+  seed_fraction_0.05/graph: 255600
+  directed_er/graph: 85200               # 213 x 2 sizes x 20 x 10
+  shapley_mean_matched/graph: 691200     # 12 variants x 16 coalitions x 3 placements x 1200
+  bootstrap_topic_clusters/policy: 7650000  # 85 x 30 panel graphs x 1000 draws x 3 replicates

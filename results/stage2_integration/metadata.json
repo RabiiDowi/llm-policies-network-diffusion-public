@@ -1,0 +1,18 @@
+{
+  "base_seed": 20261127,
+  "graph_hash": "175a8bd4df0e3def62408f750d394bda1245845884fdb70f1a506d6a6ffc6915",
+  "paid_api_calls": 0,
+  "post_id": 1,
+  "repetition_count": 3,
+  "row_count": 63,
+  "seed_hash": "200c0e0c8cf51a5b8e9401c588cb7f6fd9e859bc021d992509f68de1a6e82e43",
+  "seeds": [
+    8,
+    12,
+    15
+  ],
+  "size": 24,
+  "stage1_modified": false,
+  "topology": "erdos_renyi_directed",
+  "variant_count": 21
+}

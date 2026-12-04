@@ -1,0 +1,14 @@
+experiment:
+  name: "contextual-pilot-stage1-main-v1"
+  methodology: "contextual-pilot-v3"
+  repetitions: 20
+  max_attempts: 5
+  shuffle_seed: 20261123
+  expected_valid_decisions: 14400
+
+outputs:
+  directory: "data/raw/stage1_main_v1"
+  decisions: "data/raw/stage1_main_v1/decisions.csv"
+  attempts: "data/raw/stage1_main_v1/attempts.csv"
+  metadata: "data/raw/stage1_main_v1/request_metadata.jsonl"
+  manifest: "data/raw/stage1_main_v1/design_manifest.csv"

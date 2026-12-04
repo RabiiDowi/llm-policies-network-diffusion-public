@@ -1,0 +1,31 @@
+{
+  "code_sha256": "5d342a34610a30ae958cefba710d0b0bf5890c8c36af0916f9eef8d55284b957",
+  "config_sha256": "74e7b24f5c516d47bb9b0a6f35838f436391aacc32086e152879953847b3baf0",
+  "policy_digest": "8f8bb14b4fbdccab697dbc0e6d5cd71a659d69cfc57ee906f0149228cb1815e0",
+  "protocol_version": "stage2-v2.0.0",
+  "scenario": "directed_er",
+  "strata": [
+    {
+      "achieved_mean_reach": 121.28,
+      "calibration_runs_per_evaluation": 100,
+      "rate_matched_mean_reach": 175.82,
+      "rate_matched_probability": 0.21819444444444444,
+      "reach_matched_probability": 0.15877617801743327,
+      "size": 200,
+      "target_arm": "homogeneous_pooled",
+      "target_mean_reach": 121.27,
+      "topology": "er_directed"
+    },
+    {
+      "achieved_mean_reach": 634.49,
+      "calibration_runs_per_evaluation": 100,
+      "rate_matched_mean_reach": 945.77,
+      "rate_matched_probability": 0.21819444444444444,
+      "reach_matched_probability": 0.151891611119936,
+      "size": 1000,
+      "target_arm": "homogeneous_pooled",
+      "target_mean_reach": 634.06,
+      "topology": "er_directed"
+    }
+  ]
+}

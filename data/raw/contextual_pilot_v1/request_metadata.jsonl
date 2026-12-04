@@ -1,0 +1,388 @@
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:39:55.192295+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:39:55.833325+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:39:56.239445+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:39:56.452349+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:39:58.310529+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:39:59.512514+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:39:59.727922+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:39:59.885749+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:40:00.056206+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:40:00.226704+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:00.786362+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:01.253443+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:40:01.839860+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:01.994822+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:40:02.622939+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:02.795151+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:03.534413+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:40:04.224388+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:04.394972+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:04.794132+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:40:05.276208+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:40:07.828361+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:08.186547+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:08.789225+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:09.188680+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:40:09.543794+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:09.698307+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:40:10.323483+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:10.800490+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:11.127537+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:40:11.544759+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:11.867690+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:40:12.269861+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:40:12.726071+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:13.239238+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:40:13.856392+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:40:14.047235+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:14.462267+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:40:15.463513+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:40:15.656484+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:40:16.104779+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:16.510238+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:40:17.746751+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:40:18.456159+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:40:18.652091+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:40:18.975596+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:40:19.171628+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:40:19.359572+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:19.796512+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:40:20.206697+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:40:20.698667+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:20.850300+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:21.328262+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:40:21.723670+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:40:22.248952+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:40:22.413352+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:40:22.916050+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:23.279589+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:23.992588+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:40:24.585337+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:40:24.925630+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:40:25.257028+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:40:25.440019+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:40:25.593009+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:26.038313+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:40:26.853323+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:40:27.031522+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:40:27.192205+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:40:27.577962+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:40:27.736552+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:27.888682+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:40:28.290294+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:40:28.699588+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:40:28.874115+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:40:29.065026+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:29.416745+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:30.546607+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:40:31.145217+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:40:31.776453+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:40:31.977211+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:32.201867+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:40:32.847230+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:40:33.312162+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:40:33.725599+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:33.886988+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:34.288016+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:40:34.843608+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:35.204159+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:40:36.075058+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:40:36.395196+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:36.818505+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:40:37.612208+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:37.825860+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:40:38.531349+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:40:38.940120+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:39.134205+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:40:40.233185+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:40.441702+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:40:41.603022+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:42.012339+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:43.037119+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:43.439530+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:40:44.058929+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:40:44.575849+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:44.886356+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:40:45.771507+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:45.997461+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:40:46.939208+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:47.348026+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:48.159125+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:48.776047+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:40:50.138693+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:40:50.545889+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:40:50.919607+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:40:51.178211+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:51.363096+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:40:51.837458+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:40:52.052293+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:40:52.227172+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:52.664980+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:40:53.692861+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:54.091706+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:54.917517+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:56.334951+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:56.679072+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:40:57.163305+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:40:57.322761+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:57.543062+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:40:58.397159+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:40:58.572163+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:40:59.723207+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:41:00.130224+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:41:00.686153+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:41:00.861183+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:41:01.265731+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:41:01.458745+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:41:01.621319+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:41:02.594240+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:41:02.894920+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:41:13.759967+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:41:13.940458+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:41:14.264839+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:41:15.009982+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:41:16.107213+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:41:16.280896+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:41:16.469517+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:41:17.113098+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:41:17.549738+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:41:19.281257+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:41:19.477721+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:41:19.824636+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:41:20.250221+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:41:20.413247+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:41:20.584249+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:41:20.789741+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:41:20.995475+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:41:21.164338+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:41:21.855270+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:41:22.236965+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:41:22.851138+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:41:23.264438+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:41:23.599872+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:41:24.008709+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:41:24.505920+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:41:24.684145+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:41:25.095780+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:41:25.262648+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:41:25.734993+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:41:26.137677+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:41:26.696969+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:41:27.117720+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:41:27.544302+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:41:27.699197+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:41:28.733417+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:41:29.216078+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:41:30.097462+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:41:30.261048+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:41:31.182513+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:41:31.353326+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:41:31.528750+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:41:31.988131+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:41:32.377235+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:41:32.575773+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:41:33.292994+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:41:33.827357+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:41:33.998117+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:41:34.165222+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:41:34.541502+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:41:35.056994+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:41:35.714906+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:41:36.180842+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:41:36.557835+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:41:36.735137+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:41:37.206913+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:41:37.415715+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:41:38.216252+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:41:38.826127+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:41:39.277663+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:41:39.669849+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:41:40.229397+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:41:40.404304+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:41:40.638614+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:41:41.300325+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:41:41.914552+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:41:42.511029+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:41:43.086799+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:41:43.270115+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:41:43.790599+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:41:44.121587+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:41:44.679338+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:41:45.089766+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:41:45.670577+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:41:46.080673+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:41:46.418422+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:41:47.344187+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:41:47.895368+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:41:48.326412+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:41:48.488998+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:41:50.801245+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:41:51.468945+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:41:52.053912+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:41:52.214993+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:41:52.424377+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:41:52.973059+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:41:53.441416+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:41:53.891609+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:41:54.301359+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:41:55.160598+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:41:55.740838+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:41:56.247503+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:41:56.472424+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:41:57.069804+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:41:57.582971+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:41:57.770120+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:41:57.974927+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:41:58.505881+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:41:59.120336+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:41:59.596350+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:41:59.937424+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:00.280931+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:42:01.297485+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:01.636787+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:02.492065+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:02.710373+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:03.212690+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:03.415597+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:03.914199+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:04.270105+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:04.694491+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:42:05.260069+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:05.872339+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:06.052020+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:06.201593+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:06.541354+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:07.414113+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:07.759812+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:07.911392+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:42:08.074532+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:42:08.419231+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:08.870671+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:42:09.014496+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:09.666891+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:10.414988+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:11.113528+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:11.276137+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:42:11.453087+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:42:11.824852+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:12.632890+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:13.101630+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:13.614823+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:13.841363+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:14.683389+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:15.191671+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:15.705615+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:42:16.933813+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:17.266230+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:42:17.423781+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:17.810326+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:42:18.472082+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:19.087393+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:42:19.245508+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:19.703668+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:19.867789+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:20.424570+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:42:20.590168+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:42:21.107129+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:42:21.952644+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:22.295724+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:22.773380+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:42:22.940755+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:23.288207+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:23.805806+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:24.376066+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:42:24.770444+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:25.229529+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:25.380899+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:25.631602+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:42:25.842296+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:42:26.661425+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:42:27.139413+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:42:28.193730+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:28.722456+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:28.899595+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:29.198236+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:42:29.550780+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:42:30.018544+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:42:30.443118+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:30.757312+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:30.930031+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:42:31.119758+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:31.473718+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:31.684608+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:31.831627+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:42:32.002896+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:32.497640+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:32.671717+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:33.131107+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:33.290642+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:33.475541+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:34.137787+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:42:34.293611+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:34.654439+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:34.848809+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:36.059889+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:42:36.226017+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:36.737986+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:37.266778+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:37.438817+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:37.824080+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:37.997324+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:42:38.382857+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:38.725090+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:39.403249+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:39.673533+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:40.055311+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:40.411512+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:40.980591+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:41.124345+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:42:41.863870+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:42.224580+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:42.399081+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:42:42.580169+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:43.149908+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:43.840889+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:44.140017+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:44.633150+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:44.793399+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:45.195904+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:45.358979+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:42:45.810763+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:46.629940+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:46.939778+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:42:47.083211+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:47.450642+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:47.779597+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:47.965954+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:42:48.288756+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:48.677065+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:42:49.089911+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:49.508338+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:50.263862+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:42:50.416410+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:42:50.857828+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:51.399485+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:42:52.390449+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:52.683043+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:52.853114+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:53.280412+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:53.447010+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:53.632042+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:54.239550+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:54.388207+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:54.766927+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:54.931883+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:55.743962+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:57.109021+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:57.280662+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:42:57.691214+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:42:58.084837+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:58.415254+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:42:58.940648+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:59.560171+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:42:59.718849+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:42:59.874301+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "meta-llama/llama-3.1-8b-instruct", "timestamp": "2026-11-23T08:43:00.177494+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:43:00.335764+00:00"}
+{"inference_parameters": {"max_tokens": 300, "temperature": 0.7}, "model_id": "mistralai/ministral-8b-2512", "timestamp": "2026-11-23T08:43:00.878901+00:00"}
+{"inference_parameters": {"extra_body": {"reasoning": {"enabled": false}}, "max_tokens": 300, "temperature": 0.7}, "model_id": "qwen/qwen3.5-9b", "timestamp": "2026-11-23T08:43:01.461159+00:00"}

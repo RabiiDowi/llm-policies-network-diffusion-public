@@ -1,0 +1,4 @@
+# Everything needed to test, verify and regenerate figures (no paid API calls).
+-r requirements.txt
+-r paper/scripts/requirements.txt
+pytest==9.2.0

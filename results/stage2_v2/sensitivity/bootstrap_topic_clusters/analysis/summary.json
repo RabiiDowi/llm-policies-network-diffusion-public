@@ -1,0 +1,6 @@
+{
+  "scenario": "bootstrap_topic_clusters",
+  "layer": "policy",
+  "rows": 7650000,
+  "truncated_runs": 0
+}

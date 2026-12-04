@@ -1,0 +1,48 @@
+experiment:
+  name: "stage2-information-diffusion-v1"
+  status: "architecture_and_smoke_only"
+  stage1_policy_source: "analysis/stage1_main_v1/policies_raw.json"
+  stage1_data_type: "raw_empirical_primary"
+  smoothed_source: "analysis/stage1_main_v1/policies_smoothed.json"
+  smoothed_usage: "optional_sensitivity_only"
+
+  # The main sizes are preregistered design values, not executed here.
+  network_sizes: [100, 500, 1000]
+  topologies: [erdos_renyi_directed, scale_free_directed, modular_directed]
+  repetitions: 100
+  base_seed: 20261127
+  max_rounds: 50
+  smoke_network_size: 12
+  smoke_repetitions: 20
+
+  posts: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  roles: [viewer, socializer, sharer, debater]
+  models: [llama, ministral, qwen]
+  prompts: [concise, detailed]
+  policy_conditions: [baseline, high, low]
+
+  fair_comparison:
+    fixed_network_per_repetition: true
+    fixed_agent_assignment_per_repetition: true
+    fixed_initial_seeds_per_repetition: true
+    common_random_number_streams: true
+    initial_seeds_count: 10
+
+  homogeneous_fixed_actions:
+    source: "pooled raw Stage 1 decisions"
+    IGNORE: 0.31881944444444443
+    ENGAGE: 0.4629861111111111
+    RESHARE: 0.21819444444444444
+    sensitivity: "prespecified role-stratified and Wilson-range grid"
+
+  independent_cascade:
+    edge_probability: 0.05
+
+  linear_threshold:
+    threshold_min: 0.20
+    threshold_max: 0.50
+
+  relevance_assignment:
+    baseline: "Do not use profile interest context."
+    high: "The contextual profile includes the post topic as its focal interest."
+    low: "The contextual profile uses the configured replacement interest, excluding the post topic."

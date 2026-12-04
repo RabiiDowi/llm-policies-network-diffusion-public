@@ -1,0 +1,75 @@
+{
+  "code_sha256": "5d342a34610a30ae958cefba710d0b0bf5890c8c36af0916f9eef8d55284b957",
+  "config_sha256": "74e7b24f5c516d47bb9b0a6f35838f436391aacc32086e152879953847b3baf0",
+  "policy_digest": "8f8bb14b4fbdccab697dbc0e6d5cd71a659d69cfc57ee906f0149228cb1815e0",
+  "protocol_version": "stage2-v2.0.0",
+  "scenario": "primary",
+  "strata": [
+    {
+      "achieved_mean_reach": 123.89,
+      "calibration_runs_per_evaluation": 100,
+      "rate_matched_mean_reach": 177.91,
+      "rate_matched_probability": 0.21819444444444444,
+      "reach_matched_probability": 0.1610790628255927,
+      "size": 200,
+      "target_arm": "homogeneous_pooled",
+      "target_mean_reach": 123.83,
+      "topology": "er"
+    },
+    {
+      "achieved_mean_reach": 625.96,
+      "calibration_runs_per_evaluation": 100,
+      "rate_matched_mean_reach": 938.54,
+      "rate_matched_probability": 0.21819444444444444,
+      "reach_matched_probability": 0.15386590292109759,
+      "size": 1000,
+      "target_arm": "homogeneous_pooled",
+      "target_mean_reach": 625.84,
+      "topology": "er"
+    },
+    {
+      "achieved_mean_reach": 67.49,
+      "calibration_runs_per_evaluation": 100,
+      "rate_matched_mean_reach": 91.86,
+      "rate_matched_probability": 0.21819444444444444,
+      "reach_matched_probability": 0.1728080233979199,
+      "size": 200,
+      "target_arm": "homogeneous_pooled",
+      "target_mean_reach": 67.48,
+      "topology": "ws"
+    },
+    {
+      "achieved_mean_reach": 315.53,
+      "calibration_runs_per_evaluation": 100,
+      "rate_matched_mean_reach": 432.81,
+      "rate_matched_probability": 0.21819444444444444,
+      "reach_matched_probability": 0.17705076574293344,
+      "size": 1000,
+      "target_arm": "homogeneous_pooled",
+      "target_mean_reach": 315.5,
+      "topology": "ws"
+    },
+    {
+      "achieved_mean_reach": 143.07,
+      "calibration_runs_per_evaluation": 100,
+      "rate_matched_mean_reach": 196.24,
+      "rate_matched_probability": 0.21819444444444444,
+      "reach_matched_probability": 0.10801254356738355,
+      "size": 200,
+      "target_arm": "homogeneous_pooled",
+      "target_mean_reach": 142.93,
+      "topology": "ba"
+    },
+    {
+      "achieved_mean_reach": 760.5,
+      "calibration_runs_per_evaluation": 100,
+      "rate_matched_mean_reach": 982.44,
+      "rate_matched_probability": 0.21819444444444444,
+      "reach_matched_probability": 0.10110575951330247,
+      "size": 1000,
+      "target_arm": "homogeneous_pooled",
+      "target_mean_reach": 760.5,
+      "topology": "ba"
+    }
+  ]
+}

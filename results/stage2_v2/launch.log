@@ -1,0 +1,279 @@
+== Stage 1 integrity
+== plan (verifies 18,273,600 primary/Shapley + 9,558,360 sensitivity runs)
+== IC calibrations (re-fitted only if missing or stale for the current config)
+Traceback (most recent call last):
+  File "<stdin>", line 3, in <module>
+  File "<project-root>/src/stage2v2/runner.py", line 120, in load_calibration
+    raise RuntimeError("IC calibration was produced under a different config or policy")
+RuntimeError: IC calibration was produced under a different config or policy
+[
+  {
+    "topology": "er",
+    "size": 200,
+    "target_arm": "homogeneous_pooled",
+    "target_mean_reach": 123.83,
+    "reach_matched_probability": 0.1610790628255927,
+    "achieved_mean_reach": 123.89,
+    "rate_matched_probability": 0.21819444444444444,
+    "rate_matched_mean_reach": 177.91,
+    "calibration_runs_per_evaluation": 100
+  },
+  {
+    "topology": "er",
+    "size": 1000,
+    "target_arm": "homogeneous_pooled",
+    "target_mean_reach": 625.84,
+    "reach_matched_probability": 0.15386590292109759,
+    "achieved_mean_reach": 625.96,
+    "rate_matched_probability": 0.21819444444444444,
+    "rate_matched_mean_reach": 938.54,
+    "calibration_runs_per_evaluation": 100
+  },
+  {
+    "topology": "ws",
+    "size": 200,
+    "target_arm": "homogeneous_pooled",
+    "target_mean_reach": 67.48,
+    "reach_matched_probability": 0.1728080233979199,
+    "achieved_mean_reach": 67.49,
+    "rate_matched_probability": 0.21819444444444444,
+    "rate_matched_mean_reach": 91.86,
+    "calibration_runs_per_evaluation": 100
+  },
+  {
+    "topology": "ws",
+    "size": 1000,
+    "target_arm": "homogeneous_pooled",
+    "target_mean_reach": 315.5,
+    "reach_matched_probability": 0.17705076574293344,
+    "achieved_mean_reach": 315.53,
+    "rate_matched_probability": 0.21819444444444444,
+    "rate_matched_mean_reach": 432.81,
+    "calibration_runs_per_evaluation": 100
+  },
+  {
+    "topology": "ba",
+    "size": 200,
+    "target_arm": "homogeneous_pooled",
+    "target_mean_reach": 142.93,
+    "reach_matched_probability": 0.10801254356738355,
+    "achieved_mean_reach": 143.07,
+    "rate_matched_probability": 0.21819444444444444,
+    "rate_matched_mean_reach": 196.24,
+    "calibration_runs_per_evaluation": 100
+  },
+  {
+    "topology": "ba",
+    "size": 1000,
+    "target_arm": "homogeneous_pooled",
+    "target_mean_reach": 760.5,
+    "reach_matched_probability": 0.10110575951330247,
+    "achieved_mean_reach": 760.5,
+    "rate_matched_probability": 0.21819444444444444,
+    "rate_matched_mean_reach": 982.44,
+    "calibration_runs_per_evaluation": 100
+  }
+]
+Traceback (most recent call last):
+  File "<stdin>", line 3, in <module>
+  File "<project-root>/src/stage2v2/runner.py", line 120, in load_calibration
+    raise RuntimeError("IC calibration was produced under a different config or policy")
+RuntimeError: IC calibration was produced under a different config or policy
+[
+  {
+    "topology": "er_directed",
+    "size": 200,
+    "target_arm": "homogeneous_pooled",
+    "target_mean_reach": 121.27,
+    "reach_matched_probability": 0.15877617801743327,
+    "achieved_mean_reach": 121.28,
+    "rate_matched_probability": 0.21819444444444444,
+    "rate_matched_mean_reach": 175.82,
+    "calibration_runs_per_evaluation": 100
+  },
+  {
+    "topology": "er_directed",
+    "size": 1000,
+    "target_arm": "homogeneous_pooled",
+    "target_mean_reach": 634.06,
+    "reach_matched_probability": 0.151891611119936,
+    "achieved_mean_reach": 634.49,
+    "rate_matched_probability": 0.21819444444444444,
+    "rate_matched_mean_reach": 945.77,
+    "calibration_runs_per_evaluation": 100
+  }
+]
+== preregistered stages
+-- primary/graph
+primary/graph: 0/255600 rows present; 120 units (255600 rows) to compute; 21.4 GB free
+{
+  "scenario": "primary",
+  "layer": "graph",
+  "output": "results/stage2_v2/primary_graph.csv",
+  "rows_written": 255600,
+  "rows_total": 255600,
+  "units_computed": 120,
+  "planned_runs": 255600,
+  "complete": true
+}
+-- primary/policy
+primary/policy: 0/7650000 rows present; 600 units (7650000 rows) to compute; 21.3 GB free
+{
+  "scenario": "primary",
+  "layer": "policy",
+  "output": "results/stage2_v2/primary_policy.csv",
+  "rows_written": 7650000,
+  "rows_total": 7650000,
+  "units_computed": 600,
+  "planned_runs": 7650000,
+  "complete": true
+}
+-- shapley/graph
+shapley/graph: 0/648120 rows present; 120 units (648120 rows) to compute; 18.4 GB free
+{
+  "scenario": "shapley",
+  "layer": "graph",
+  "output": "results/stage2_v2/shapley_graph.csv",
+  "rows_written": 648120,
+  "rows_total": 648120,
+  "units_computed": 120,
+  "planned_runs": 648000,
+  "complete": true
+}
+-- shapley/policy
+shapley/policy: 0/9720000 rows present; 120 units (9720000 rows) to compute; 18.2 GB free
+{
+  "scenario": "shapley",
+  "layer": "policy",
+  "output": "results/stage2_v2/shapley_policy.csv",
+  "rows_written": 9720000,
+  "rows_total": 9720000,
+  "units_computed": 120,
+  "planned_runs": 9720000,
+  "complete": true
+}
+== sensitivity scenarios (separate outputs under results/stage2_v2/sensitivity/)
+-- smoothed_policies/graph
+smoothed_policies/graph: 0/253200 rows present; 120 units (253200 rows) to compute; 15.6 GB free
+{
+  "scenario": "smoothed_policies",
+  "layer": "graph",
+  "output": "results/stage2_v2/sensitivity/smoothed_policies/graph.csv",
+  "rows_written": 253200,
+  "rows_total": 253200,
+  "units_computed": 120,
+  "planned_runs": 253200,
+  "complete": true
+}
+-- ic_grid/graph
+ic_grid/graph: 0/6000 rows present; 120 units (6000 rows) to compute; 15.5 GB free
+{
+  "scenario": "ic_grid",
+  "layer": "graph",
+  "output": "results/stage2_v2/sensitivity/ic_grid/graph.csv",
+  "rows_written": 6000,
+  "rows_total": 6000,
+  "units_computed": 120,
+  "planned_runs": 6000,
+  "complete": true
+}
+-- lt_grid/graph
+lt_grid/graph: 0/1560 rows present; 120 units (1560 rows) to compute; 15.5 GB free
+{
+  "scenario": "lt_grid",
+  "layer": "graph",
+  "output": "results/stage2_v2/sensitivity/lt_grid/graph.csv",
+  "rows_written": 1560,
+  "rows_total": 1560,
+  "units_computed": 120,
+  "planned_runs": 1560,
+  "complete": true
+}
+-- interests_2/graph
+interests_2/graph: 0/180000 rows present; 120 units (180000 rows) to compute; 15.5 GB free
+{
+  "scenario": "interests_2",
+  "layer": "graph",
+  "output": "results/stage2_v2/sensitivity/interests_2/graph.csv",
+  "rows_written": 180000,
+  "rows_total": 180000,
+  "units_computed": 120,
+  "planned_runs": 180000,
+  "complete": true
+}
+-- interests_4/graph
+interests_4/graph: 0/180000 rows present; 120 units (180000 rows) to compute; 15.4 GB free
+{
+  "scenario": "interests_4",
+  "layer": "graph",
+  "output": "results/stage2_v2/sensitivity/interests_4/graph.csv",
+  "rows_written": 180000,
+  "rows_total": 180000,
+  "units_computed": 120,
+  "planned_runs": 180000,
+  "complete": true
+}
+-- seed_fraction_0.01/graph
+seed_fraction_0.01/graph: 0/255600 rows present; 120 units (255600 rows) to compute; 15.4 GB free
+{
+  "scenario": "seed_fraction_0.01",
+  "layer": "graph",
+  "output": "results/stage2_v2/sensitivity/seed_fraction_0.01/graph.csv",
+  "rows_written": 255600,
+  "rows_total": 255600,
+  "units_computed": 120,
+  "planned_runs": 255600,
+  "complete": true
+}
+-- seed_fraction_0.05/graph
+seed_fraction_0.05/graph: 0/255600 rows present; 120 units (255600 rows) to compute; 15.3 GB free
+{
+  "scenario": "seed_fraction_0.05",
+  "layer": "graph",
+  "output": "results/stage2_v2/sensitivity/seed_fraction_0.05/graph.csv",
+  "rows_written": 255600,
+  "rows_total": 255600,
+  "units_computed": 120,
+  "planned_runs": 255600,
+  "complete": true
+}
+-- directed_er/graph
+directed_er/graph: 0/85200 rows present; 40 units (85200 rows) to compute; 15.2 GB free
+{
+  "scenario": "directed_er",
+  "layer": "graph",
+  "output": "results/stage2_v2/sensitivity/directed_er/graph.csv",
+  "rows_written": 85200,
+  "rows_total": 85200,
+  "units_computed": 40,
+  "planned_runs": 85200,
+  "complete": true
+}
+-- shapley_mean_matched/graph
+shapley_mean_matched/graph: 0/691200 rows present; 120 units (691200 rows) to compute; 15.2 GB free
+{
+  "scenario": "shapley_mean_matched",
+  "layer": "graph",
+  "output": "results/stage2_v2/sensitivity/shapley_mean_matched/graph.csv",
+  "rows_written": 691200,
+  "rows_total": 691200,
+  "units_computed": 120,
+  "planned_runs": 691200,
+  "complete": true
+}
+-- bootstrap_topic_clusters/policy
+bootstrap_topic_clusters/policy: 0/7650000 rows present; 600 units (7650000 rows) to compute; 15.0 GB free
+{
+  "scenario": "bootstrap_topic_clusters",
+  "layer": "policy",
+  "output": "results/stage2_v2/sensitivity/bootstrap_topic_clusters/policy.csv",
+  "rows_written": 7650000,
+  "rows_total": 7650000,
+  "units_computed": 600,
+  "planned_runs": 7650000,
+  "complete": true
+}
+== Stage 1 integrity (post-run)
+All stages complete. Analyse with:
+  PYTHONPATH=src ./.venv/bin/python src/analyze_stage2_v2.py --output-dir results/stage2_v2
+EXIT 0

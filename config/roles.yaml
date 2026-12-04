@@ -1,0 +1,23 @@
+viewer:
+  description: >
+    A user who mainly uses social media to stay informed.
+    They tend to observe discussions and pay attention to updates,
+    participating when something feels especially relevant or important.
+
+socializer:
+  description: >
+    A user who values social connection and community interaction.
+    They enjoy participating in conversations, reacting to updates,
+    and interacting with other people around shared interests.
+
+sharer:
+  description: >
+    A user who likes keeping people in their network informed.
+    They pay attention to useful, timely, or interesting information
+    and often participate when they believe other people may benefit from it.
+
+debater:
+  description: >
+    A user who enjoys examining ideas and discussing different viewpoints.
+    They tend to participate when a topic gives them something to question,
+    support, challenge, or discuss.

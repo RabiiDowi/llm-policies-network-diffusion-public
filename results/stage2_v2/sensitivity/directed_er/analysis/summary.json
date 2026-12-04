@@ -1,0 +1,6 @@
+{
+  "scenario": "directed_er",
+  "layer": "graph",
+  "rows": 85200,
+  "truncated_runs": 0
+}

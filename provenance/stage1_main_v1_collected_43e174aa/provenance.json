@@ -1,0 +1,76 @@
+{
+  "configuration_hash": "43e174aa1ac71ff3e9688b3788f7cfd62dec817a5e6d3d02a3f2a230ceb76048",
+  "editor_history_available": false,
+  "files": [
+    {
+      "bytes": 3868,
+      "path": "config/agent_profiles_contextual.yaml",
+      "sha256": "9c50aed86df218834305fca3f5ec8f5267f4d604a111765a30b0a32c65694c24"
+    },
+    {
+      "bytes": 1435,
+      "path": "config/contextual_posts.yaml",
+      "sha256": "2def82271c279e39c07447a8cb2f2bcd1826eec961bb9e46539c090961989467"
+    },
+    {
+      "bytes": 345,
+      "path": "config/experiment.yaml",
+      "sha256": "41a681a93b199e81464615f5a73bf3ccadc403b9cfe0789051908ae3b951dcdd"
+    },
+    {
+      "bytes": 761,
+      "path": "config/posts.yaml",
+      "sha256": "bd1ff3c24a3f5f622877a8010bb96361003ab4211a24b17d8461dc6a38d2a4ef"
+    },
+    {
+      "bytes": 1307,
+      "path": "config/prompts.yaml",
+      "sha256": "05cdf0110f78fb901de60c17aed95b78c0115021149f4450d61b9e9e9011674f"
+    },
+    {
+      "bytes": 1533,
+      "path": "config/prompts_contextual.yaml",
+      "sha256": "955b7c890465ee7988dfdc4434c6ef39031842c105c389863c4fe44481db0c9f"
+    },
+    {
+      "bytes": 900,
+      "path": "config/roles.yaml",
+      "sha256": "683bfc8e0cdd765e4b13a9238eba52bd0adc33d9e60adbe5290ac299699c37a4"
+    },
+    {
+      "bytes": 458,
+      "path": "config/stage1_main.yaml",
+      "sha256": "2b5852be5e6570d5cf7fc346069ef7026ff890dc6dbc04a54e026ac4cae03da1"
+    },
+    {
+      "bytes": 14454,
+      "path": "src/contextual_pilot.py",
+      "sha256": "b92a0dfa047e93abf11671891ea1f1b62eb1c2faf29c663efcba93d04fa863b7"
+    },
+    {
+      "bytes": 2038,
+      "path": "src/model_clients/openrouter_client.py",
+      "sha256": "10675935726d4168310a5e7e777e26ed8fa3bef398d3a6b7b8b96d9788af1174"
+    },
+    {
+      "bytes": 14240,
+      "path": "src/run_contextual_pilot.py",
+      "sha256": "7a866a8117cb7686547837c31e2dae5dc7ea8dbbcac7bf5c82e804604361baf1"
+    },
+    {
+      "bytes": 6242,
+      "path": "src/run_stage1_main.py",
+      "sha256": "5db77635e55ef163ceabee5321653c14461be5b716b4f1e18b33cdb653e6d773"
+    },
+    {
+      "bytes": 422,
+      "path": "src/validate_output.py",
+      "sha256": "443876d888cce234bccec5e65409fd0351519df215dd568643ee52812b4c71bf"
+    }
+  ],
+  "git_available": false,
+  "limitation": "The exact source state producing 83dedb cannot be reconstructed: no Git repository or pre-collection editor/VS Code backup snapshot was found.",
+  "setup_manifest_hash": "83dedb11678bb8bc3d9280ab8cf78769c12191102af92616922d0fcd0f3f1eed",
+  "snapshot": "stage1_main_v1_collected_43e174aa",
+  "source_snapshot_hash": "111ef7fa6b2471fcfd455a4cc48dfc7e40e67d4c92cdf69e4be6e3dd89a7bbe2"
+}

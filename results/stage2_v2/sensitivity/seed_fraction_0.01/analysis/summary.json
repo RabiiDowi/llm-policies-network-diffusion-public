@@ -1,0 +1,6 @@
+{
+  "scenario": "seed_fraction_0.01",
+  "layer": "graph",
+  "rows": 255600,
+  "truncated_runs": 0
+}

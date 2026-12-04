@@ -1,0 +1,6 @@
+decision_id,attempt_id,model,role,prompt_type,post_text,raw_response,action
+1,1,openrouter/free,sharer,concise,A community library plans to open a new reading area next month.,RESHARE,RESHARE
+2,2,openrouter/free,sharer,concise,A neighborhood cafe introduced a new seasonal menu.,ENGAGE,ENGAGE
+3,3,openrouter/free,sharer,concise,A local community group scheduled a weekend cleanup event.,RESHARE,RESHARE
+4,4,openrouter/free,sharer,concise,A neighborhood cafe introduced a new seasonal menu.,ENGAGE,ENGAGE
+5,5,openrouter/free,sharer,concise,A community library plans to open a new reading area next month.,RESHARE,RESHARE

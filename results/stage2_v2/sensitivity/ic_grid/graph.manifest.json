@@ -1,0 +1,136 @@
+{
+  "calibration_sha256": null,
+  "code_sha256": "5d342a34610a30ae958cefba710d0b0bf5890c8c36af0916f9eef8d55284b957",
+  "config_sha256": "74e7b24f5c516d47bb9b0a6f35838f436391aacc32086e152879953847b3baf0",
+  "fields": [
+    "run_key",
+    "stage",
+    "layer",
+    "topology",
+    "size",
+    "realization",
+    "replicate",
+    "draw",
+    "placement",
+    "topic",
+    "arm",
+    "family",
+    "model",
+    "prompt",
+    "coalition",
+    "parameter",
+    "reach",
+    "cascade_size",
+    "new_propagation_events",
+    "engage_count",
+    "ignore_count",
+    "max_depth",
+    "mean_depth",
+    "rounds",
+    "truncated",
+    "seed_count",
+    "largest_component"
+  ],
+  "planned_runs": 6000,
+  "policy_digest": "8f8bb14b4fbdccab697dbc0e6d5cd71a659d69cfc57ee906f0149228cb1815e0",
+  "protocol_version": "stage2-v2.0.0",
+  "scenario": {
+    "arms": [
+      {
+        "family": "ic",
+        "id": "ic:p=0.0200",
+        "probability": 0.02
+      },
+      {
+        "family": "ic",
+        "id": "ic:p=0.0500",
+        "probability": 0.05
+      },
+      {
+        "family": "ic",
+        "id": "ic:p=0.1000",
+        "probability": 0.1
+      },
+      {
+        "family": "ic",
+        "id": "ic:p=0.2182",
+        "probability": 0.21819444444444444
+      },
+      {
+        "family": "ic",
+        "id": "ic:p=0.3000",
+        "probability": 0.3
+      }
+    ],
+    "bootstrap_cluster": "post",
+    "calibration": "primary",
+    "coalitions": null,
+    "draws": [
+      0
+    ],
+    "interests_per_agent": 1,
+    "kind": "diffusion",
+    "layer": "graph",
+    "name": "ic_grid",
+    "output": "sensitivity/ic_grid/graph.csv",
+    "placements": [
+      "random",
+      "sharer_hub",
+      "sharer_periphery"
+    ],
+    "policy_source": "raw",
+    "realizations": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "replicates": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "seed_fraction": 0.02,
+    "sensitivity": true,
+    "shapley_reference": "non_resharing",
+    "sizes": [
+      200,
+      1000
+    ],
+    "topologies": {
+      "ba": {
+        "attachments": 3
+      },
+      "er": {
+        "mean_degree": 6
+      },
+      "ws": {
+        "degree": 6,
+        "rewiring_probability": 0.1
+      }
+    }
+  }
+}

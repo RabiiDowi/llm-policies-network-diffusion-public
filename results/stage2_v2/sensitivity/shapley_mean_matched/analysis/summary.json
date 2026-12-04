@@ -1,0 +1,6 @@
+{
+  "scenario": "shapley_mean_matched",
+  "layer": "graph",
+  "rows": 691200,
+  "truncated_runs": 0
+}
