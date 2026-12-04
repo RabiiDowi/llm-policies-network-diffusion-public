@@ -206,7 +206,14 @@ class RunnerTests(unittest.TestCase):
         self.assertEqual(matched, scheduled_rows(scenario, topics))
 
     def test_full_run_refused_without_authorization(self):
-        result = subprocess.run(launch(self.config, Path(self.tmp.name) / "x", "--stage", "primary"),
+        # The committed protocol is authorized (the full run was launched), so the small config inherits
+        # full_experiment_authorized: true. This test checks the gate itself, so it sets the flag to false
+        # explicitly in its own copy of the config.
+        config = yaml.safe_load(Path(self.config).read_text(encoding="utf-8"))
+        config["execution"]["full_experiment_authorized"] = False
+        unauthorized = Path(self.tmp.name) / "config_unauthorized.yaml"
+        unauthorized.write_text(yaml.safe_dump(config, sort_keys=False), encoding="utf-8")
+        result = subprocess.run(launch(unauthorized, Path(self.tmp.name) / "x", "--stage", "primary"),
                                 cwd=ROOT, env=self.env, capture_output=True, text=True)
         self.assertNotEqual(result.returncode, 0)
         self.assertIn("full_experiment_authorized", result.stderr)

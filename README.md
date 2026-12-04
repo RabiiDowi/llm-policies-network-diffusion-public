@@ -134,7 +134,7 @@ python3 -m venv .venv
 - the nine figures were pixel-identical (their PDFs differ only in creation dates);
 - all 81 number checks passed.
 
-**Tests.** 97 of 98 tests pass. The exception, `test_full_run_refused_without_authorization`, was written while the protocol's launch flag `execution.full_experiment_authorized` was `false`. The flag was set to `true` to launch the experiment, and the committed configuration is the one actually used. With the flag set, the runner still refuses the test's run, but through a different check (missing calibration), so the test's expected message no longer appears. The configuration is left as it was run.
+**Tests.** All 98 tests pass (and 24 subtests), run on 4 December 2026 in the fresh environment. `test_full_run_refused_without_authorization` checks the launch gate, so it sets `execution.full_experiment_authorized: false` in its own temporary copy of the configuration. The committed protocol stays as it was run, with the flag `true`.
 
 ## Running the experiments (not needed to reproduce the results)
 
@@ -195,4 +195,4 @@ No license has been chosen yet, so all rights are reserved. The repository is pu
 
   Reuse of the generated decisions is subject to these terms, including the Llama acceptable-use policy.
 - **Course Word template:** the paper was formatted with a journal-style template supplied for the course. The template is third-party material and is **not** included. `paper/scripts/build_paper.py` needs it to rebuild the `.docx`.
-- **AI assistance:** Parts of the code, analysis checks and documentation were prepared with an AI assistant (Claude, Anthropic). All research decisions, and responsibility for them, are the author's. See the AI-use declaration in the paper.
+- **AI assistance:** ChatGPT (OpenAI) and Claude Code (Anthropic) helped write, debug and validate code, analysis scripts and analysis workflows, draft and edit the manuscript and documentation, and check the consistency of the reported numbers; this went beyond grammar correction. The author ran all code, made or approved every research decision, and remains fully responsible for the final research. No figure was created or altered with an image-generation model. See §4.7 and the AI declaration in the paper.

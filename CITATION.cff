@@ -5,6 +5,7 @@ type: software
 authors:
   - family-names: Eldawi
     given-names: Rabih
+    affiliation: "Department of Computer Science and Mathematics, Lebanese American University (LAU), Lebanon"
 date-released: 2026-12-04
 keywords:
   - LLM-based social simulation

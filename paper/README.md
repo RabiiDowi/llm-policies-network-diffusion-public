@@ -21,6 +21,11 @@
 | `highlights.md` | IP&M highlights (separate submission file) |
 | `independent_assessment.md`, `ipm_ainet_compliance_report.md` | Critical assessment and journal-compliance report |
 
+## Before journal submission
+
+- **Acknowledgement:** the paper has no acknowledgements paragraph yet, because the supervisor's name has not been confirmed. Once it is, add before "**Data and code availability.**" in `manuscript_source.md`: "**Acknowledgements.** The author thanks [name] for academic supervision of this project in CSC689, Research Methods in Computer Science, at the Lebanese American University." Then rebuild.
+- **Competing interests:** the author is to confirm the drafted declaration.
+
 ## Rebuild
 
 Install `requirements-dev.txt` (repository root) into `.venv`; it covers every script below.
