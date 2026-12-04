@@ -19,5 +19,5 @@ abstract: >-
   policies drive a preregistered single-exposure diffusion experiment on
   Erdős–Rényi, Watts–Strogatz and Barabási–Albert networks.
   All findings concern simulated LLM-agent behavior.
+repository-code: "https://github.com/RabiiDowi/llm-policies-network-diffusion-public"
 # license: to be added after the license is chosen
-# repository-code: to be added once the GitHub repository exists

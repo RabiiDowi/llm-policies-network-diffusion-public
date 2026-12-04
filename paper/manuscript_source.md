@@ -370,7 +370,7 @@ Future work follows directly from the limitations. First, an exposure-sensitive 
 
 # Declarations
 
-**Data and code availability.** [To be completed by the authors: repository URL. The repository contains the Stage 1 decisions, Stage 2 configuration, analysis outputs, figure-generation scripts and the preregistered protocol.]
+**Data and code availability.** The code, Stage 1 decisions, frozen policies, Stage 2 configuration and preregistered protocol, analysis outputs and figure-generation scripts are publicly available at https://github.com/RabiiDowi/llm-policies-network-diffusion-public. The raw per-run Stage 2 output files (about 7 GB) are not included because of their size; their SHA-256 checksums are provided in the repository.
 
 **Declaration of generative AI and AI-assisted technologies in the writing process.** [To be completed and confirmed by the authors. During the preparation of this work the authors used an AI assistant (Claude, Anthropic) to help draft and edit the manuscript and figure-generation code. The authors reviewed and edited the content and take full responsibility for the publication.]
 
