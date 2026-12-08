@@ -63,7 +63,7 @@ REFS = {
     "yang2024": dict(au="Z. Yang, Z. Zhang, Z. Zheng, Y. Jiang, Z. Gan, Z. Wang, Z. Ling, J. Chen, et al.", ti="OASIS: Open agent social interaction simulations with one million agents", ve="arXiv preprint", det="arXiv:2411.11581", yr=2024, doi="10.48550/arXiv.2411.11581", pre=True),
     "mou2024": dict(au="X. Mou, Z. Wei, X. Huang", ti="Unveiling the truth and facilitating change: Towards agent-based large-scale social movement simulation", ve="in: Findings of the Association for Computational Linguistics: ACL 2024, Association for Computational Linguistics", det="pp. 4789–4809", yr=2024, doi="10.18653/v1/2024.findings-acl.285", conf=True),
     "li2025": dict(au="X. Li, Z. Guo, Q. Guo, H. Jin, W. Ma, M. Zhang", ti="Integrating LLM and diffusion-based agents for social simulation", ve="arXiv preprint", det="arXiv:2510.16366", yr=2025, doi="10.48550/arXiv.2510.16366", pre=True),
-    "feng2025": dict(au="M. Feng, E. Hitz, L. Lazzaro, R. Tanase, R. Algesheimer, M.S. Mariani", ti="The amplifier effect of artificial agents in social contagion", ve="arXiv preprint", det="arXiv:2502.21037", yr=2025, doi="10.48550/arXiv.2502.21037", pre=True),
+    "feng2026": dict(au="M. Feng, E. Hitz, L. Lazzaro, R. Tănase, R. Algesheimer, M.S. Mariani", ti="The amplifier effect of artificial agents in social contagion", ve="npj Complexity", det="", yr=2026, doi="10.1038/s44260-026-00101-2"),
     "argyle2023": dict(au="L.P. Argyle, E.C. Busby, N. Fulda, J.R. Gubler, C. Rytting, D. Wingate", ti="Out of one, many: Using language models to simulate human samples", ve="Political Analysis", det="31 (3) 337–351", yr=2023, doi="10.1017/pan.2023.2"),
     "erdos1959": dict(au="P. Erdős, A. Rényi", ti="On random graphs I", ve="Publicationes Mathematicae Debrecen", det="6 (3–4) 290–297", yr=1959, doi="10.5486/PMD.1959.6.3-4.12"),
     "gilbert1959": dict(au="E.N. Gilbert", ti="Random graphs", ve="The Annals of Mathematical Statistics", det="30 (4) 1141–1144", yr=1959, doi="10.1214/aoms/1177706098"),
@@ -73,6 +73,8 @@ REFS = {
     "owen2007": dict(au="A.B. Owen", ti="The pigeonhole bootstrap", ve="The Annals of Applied Statistics", det="1 (2) 386–411", yr=2007, doi="10.1214/07-AOAS122"),
     "cameron2008": dict(au="A.C. Cameron, J.B. Gelbach, D.L. Miller", ti="Bootstrap-based improvements for inference with clustered errors", ve="The Review of Economics and Statistics", det="90 (3) 414–427", yr=2008, doi="10.1162/rest.90.3.414"),
     "holm1979": dict(au="S. Holm", ti="A simple sequentially rejective multiple test procedure", ve="Scandinavian Journal of Statistics", det="6 (2) 65–70", yr=1979, doi=None, url="https://www.jstor.org/stable/4615733"),
+    "benjamini1995": dict(au="Y. Benjamini, Y. Hochberg", ti="Controlling the false discovery rate: A practical and powerful approach to multiple testing", ve="Journal of the Royal Statistical Society: Series B (Methodological)", det="57 (1) 289–300", yr=1995, doi="10.1111/j.2517-6161.1995.tb02031.x"),
+    "benjamini2001": dict(au="Y. Benjamini, D. Yekutieli", ti="The control of the false discovery rate in multiple testing under dependency", ve="The Annals of Statistics", det="29 (4) 1165–1188", yr=2001, doi="10.1214/aos/1013699998"),
     "nosek2018": dict(au="B.A. Nosek, C.R. Ebersole, A.C. DeHaven, D.T. Mellor", ti="The preregistration revolution", ve="Proceedings of the National Academy of Sciences", det="115 (11) 2600–2606", yr=2018, doi="10.1073/pnas.1708274114"),
 }
 
@@ -81,6 +83,17 @@ TEXT_TWIPS = 11906 - 680 - 851          # body section: page width minus left/ri
 
 
 # ------------------------------------------------------------------ inline markup -> runs
+HYPERLINKS = {}                      # url -> relationship id (external hyperlinks, added to document.xml.rels)
+URL_RE = re.compile(r"(https?://[^\s<>()\[\]]+[^\s<>()\[\].,;:])")
+
+
+def hyperlink(url, rpr):
+    """A clickable external hyperlink run in the template's Hyperlink character style."""
+    rid = HYPERLINKS.setdefault(url, f"rIdPaperLink{len(HYPERLINKS) + 1}")
+    return (f'<w:hyperlink r:id="{rid}" w:history="1"><w:r><w:rPr><w:rStyle w:val="Hyperlink"/>{rpr}</w:rPr>'
+            f'<w:t xml:space="preserve">{escape(url)}</w:t></w:r></w:hyperlink>')
+
+
 def runs(text, size=None, base_bold=False, base_italic=False, cites=None):
     """**bold**, *italic*, [@a; @b] citations -> numbered [n, m]."""
     if cites is not None:
@@ -125,7 +138,13 @@ def runs(text, size=None, base_bold=False, base_italic=False, cites=None):
                 va, seg = '<w:vertAlign w:val="subscript"/>', seg[2:-1]
             elif seg.startswith("^{"):
                 va, seg = '<w:vertAlign w:val="superscript"/>', seg[2:-1]
-            xml.append(f'<w:r><w:rPr>{rpr}{va}</w:rPr><w:t xml:space="preserve">{escape(seg)}</w:t></w:r>')
+            for k, piece in enumerate(URL_RE.split(seg)):
+                if not piece:
+                    continue
+                if k % 2 == 1:
+                    xml.append(hyperlink(piece, rpr + va))
+                else:
+                    xml.append(f'<w:r><w:rPr>{rpr}{va}</w:rPr><w:t xml:space="preserve">{escape(piece)}</w:t></w:r>')
     return "".join(xml)
 
 
@@ -172,13 +191,31 @@ def _mr(t):
     return f'<m:r><w:rPr>{FONT}</w:rPr><m:t xml:space="preserve">{escape(t)}</m:t></m:r>'
 
 
-SHAPLEY_OMML = ('<w:p><w:pPr><w:spacing w:before="120" w:after="160"/><w:jc w:val="center"/></w:pPr><m:oMathPara><m:oMath>'
+SHAPLEY_MATH = ('<m:oMathPara><m:oMath>'
                 f'<m:sSub><m:e>{_mr("φ")}</m:e><m:sub>{_mr("r")}</m:sub></m:sSub>{_mr("=")}'
                 '<m:nary><m:naryPr><m:chr m:val="∑"/><m:limLoc m:val="undOvr"/><m:supHide m:val="1"/></m:naryPr>'
                 f'<m:sub>{_mr("S⊆R∖{r}")}</m:sub><m:sup/><m:e>'
                 f'<m:f><m:num>{_mr("|S|! (|R|−|S|−1)!")}</m:num><m:den>{_mr("|R|!")}</m:den></m:f>'
                 f'<m:d><m:dPr><m:begChr m:val="["/><m:endChr m:val="]"/></m:dPr><m:e>{_mr("v(S∪{r})−v(S)")}</m:e></m:d>'
-                '</m:e></m:nary></m:oMath></m:oMathPara></w:p>')
+                '</m:e></m:nary></m:oMath></m:oMathPara>')
+
+
+def numbered_equation(math, number):
+    """Display equation (editable Word equation) centred, with its number right-aligned: a borderless
+    one-row table [spacer | equation | (n)], the usual layout for numbered equations in Word."""
+    side = 900
+    mid = TEXT_TWIPS - 2 * side
+    cell = lambda w, inner, jc: (f'<w:tc><w:tcPr><w:tcW w:w="{w}" w:type="dxa"/><w:vAlign w:val="center"/></w:tcPr>'
+                                 f'<w:p><w:pPr><w:spacing w:before="0" w:after="0"/><w:jc w:val="{jc}"/></w:pPr>{inner}</w:p></w:tc>')
+    num = f'<w:r><w:rPr>{FONT}</w:rPr><w:t xml:space="preserve">({number})</w:t></w:r>'
+    return ('<w:tbl><w:tblPr><w:tblW w:w="' + str(TEXT_TWIPS) + '" w:type="dxa"/><w:jc w:val="center"/>'
+            '<w:tblBorders><w:top w:val="nil"/><w:left w:val="nil"/><w:bottom w:val="nil"/><w:right w:val="nil"/>'
+            '<w:insideH w:val="nil"/><w:insideV w:val="nil"/></w:tblBorders><w:tblLayout w:type="fixed"/>'
+            '<w:tblCellMar><w:left w:w="0" w:type="dxa"/><w:right w:w="0" w:type="dxa"/></w:tblCellMar>'
+            '<w:tblLook w:val="0000"/></w:tblPr>'
+            f'<w:tblGrid><w:gridCol w:w="{side}"/><w:gridCol w:w="{mid}"/><w:gridCol w:w="{side}"/></w:tblGrid>'
+            '<w:tr><w:trPr><w:cantSplit/></w:trPr>' + cell(side, "", "left") + cell(mid, math, "center") + cell(side, num, "right") + '</w:tr></w:tbl>'
+            '<w:p><w:pPr><w:spacing w:before="0" w:after="60"/></w:pPr></w:p>')
 
 
 class Figures:
@@ -242,14 +279,16 @@ def reference_entry(n, key):
     elif r.get("pre"):
         body = f"{r['au']}, {r['ti']}, {r['det']} [preprint], {r['yr']}."
     else:
-        body = f"{r['au']}, {r['ti']}, {r['ve']} {r['det']} ({r['yr']})."
-    text = f"[{n}]\t{body} {link}"
+        body = f"{r['au']}, {r['ti']}, {r['ve']}{' ' + r['det'] if r['det'] else ''} ({r['yr']})."
+    text = f"[{n}]\t{body} "
+    rpr = f'{FONT}<w:sz w:val="18"/><w:szCs w:val="18"/>'
     return ('<w:p><w:pPr><w:pStyle w:val="ElsReferences"/><w:numPr><w:ilvl w:val="0"/><w:numId w:val="0"/></w:numPr>'
             '<w:tabs><w:tab w:val="left" w:pos="510"/></w:tabs><w:spacing w:before="0" w:after="60" w:line="240" w:lineRule="auto"/>'
             '<w:ind w:left="510" w:hanging="510"/><w:jc w:val="both"/></w:pPr>'
             + "".join(
                 f'<w:r><w:rPr>{FONT}<w:sz w:val="18"/><w:szCs w:val="18"/></w:rPr>' + ("<w:tab/>" if seg == "\t" else f'<w:t xml:space="preserve">{escape(seg)}</w:t>') + "</w:r>"
                 for seg in re.split(r"(\t)", text) if seg)
+            + (hyperlink(link, rpr) if link else "")
             + "</w:p>")
 
 
@@ -377,7 +416,7 @@ def build_body(body, figs):
             out.append(figs.add(fname, float(w)))
             out.append(caption(cap, "ElsFigureCaption", cites))
         elif ln == "{{EQ|shapley}}":
-            out.append(SHAPLEY_OMML)
+            out.append(numbered_equation(SHAPLEY_MATH, 1))
         elif ln.startswith("{{VERBATIM|"):
             path, k = ln[11:-2].split("|")
             out.append(verbatim(_yaml(path)[k]))
@@ -463,6 +502,8 @@ def main():
     rels = files["word/_rels/document.xml.rels"].decode()
     add = "".join(f'<Relationship Id="{rid}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" '
                   f'Target="media/{fn}"/>' for rid, fn in figs.items)
+    add += "".join(f'<Relationship Id="{rid}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink" '
+                   f'Target="{escape(url)}" TargetMode="External"/>' for url, rid in HYPERLINKS.items())
     files["word/_rels/document.xml.rels"] = rels.replace("</Relationships>", add + "</Relationships>").encode()
     for rid, fn in figs.items:
         files[f"word/media/{fn}"] = (FIGDIR / fn).read_bytes()
@@ -493,10 +534,21 @@ def main():
     if "<dc:title>" not in core:
         core = core.replace("<cp:lastModifiedBy>", f"<dc:title>{escape(title)}</dc:title><cp:lastModifiedBy>", 1)
     files["docProps/core.xml"] = core.encode()
+    # inherited Microsoft Information Protection (sensitivity label) properties of the template's organization:
+    # drop every MSIP_Label_* custom property, and the custom-properties part itself if nothing else remains
+    if "docProps/custom.xml" in files:
+        custom = re.sub(r'<property [^>]*name="MSIP_Label_[^"]*"[^>]*>.*?</property>', "", files["docProps/custom.xml"].decode(), flags=re.S)
+        if "<property " in custom:
+            files["docProps/custom.xml"] = custom.encode()
+        else:
+            del files["docProps/custom.xml"]
+            files["_rels/.rels"] = re.sub(r'<Relationship [^>]*Target="docProps/custom.xml"/>', "", files["_rels/.rels"].decode()).encode()
+            files["[Content_Types].xml"] = re.sub(r'<Override PartName="/docProps/custom.xml"[^>]*/>', "", files["[Content_Types].xml"].decode()).encode()
     OUT.unlink(missing_ok=True)
     with zipfile.ZipFile(OUT, "w", zipfile.ZIP_DEFLATED) as z:
         for n in zin.namelist():
-            z.writestr(n, files[n])
+            if n in files:
+                z.writestr(n, files[n])
         for rid, fn in figs.items:
             z.writestr(f"word/media/{fn}", files[f"word/media/{fn}"])
     # bibliography (cited entries, in citation order)

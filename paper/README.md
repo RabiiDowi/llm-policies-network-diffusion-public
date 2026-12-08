@@ -32,7 +32,7 @@ Install `requirements-dev.txt` (repository root) into `.venv`; it covers every s
 
 ```bash
 .venv/bin/python paper/scripts/bh_sensitivity.py
-.venv/bin/python paper/scripts/boundary_correction.py          # needs the raw Stage 2 run files (not public; ~0.5 GB RAM)
+.venv/bin/python paper/scripts/boundary_correction.py          # needs the raw Stage 2 run files (release stage2-raw-v1, ./download_stage2_raw.sh; ~0.5 GB RAM)
 .venv/bin/python paper/scripts/boundary_correction_summary.py
 .venv/bin/python paper/scripts/heldout_prediction.py
 .venv/bin/python paper/scripts/make_figures.py                 # Fig. 4 and 9 read paper/boundary_correction/

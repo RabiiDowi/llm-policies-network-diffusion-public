@@ -121,8 +121,8 @@ python3 -m venv .venv
 | Presentation data and topology figure | this repository | `.venv/bin/python presentation/extract_deck_data.py` and `.venv/bin/python presentation/make_topology_figure.py` |
 | Presentation (`.pptx`) | this repository + Node.js | `cd presentation && npm ci && node build_deck.js` |
 | Unit tests | this repository | `PYTHONPATH=src .venv/bin/python -m pytest tests` |
-| Recomputing the boundary correction itself (`paper/scripts/boundary_correction.py`) | **raw Stage 2 run files** (not public) | see [Data availability](#data-availability) |
-| Re-running the Stage 2 analysis from runs (`src/analyze_stage2_v2.py`) | **raw Stage 2 run files** (not public) | as above |
+| Recomputing the boundary correction itself (`paper/scripts/boundary_correction.py`) | **raw Stage 2 run files** (release `stage2-raw-v1`; `./download_stage2_raw.sh`) | see [Data availability](#data-availability) |
+| Re-running the Stage 2 analysis from runs (`src/analyze_stage2_v2.py`) | **raw Stage 2 run files** (release `stage2-raw-v1`) | as above |
 | Rebuilding the Word manuscript (`paper/scripts/build_paper.py`) | **the course's Word template** (third-party, not distributed) | the committed `.docx` and its PDF preview are the built manuscript |
 | Re-running the Stage 2 simulations | this repository + many CPU-hours (no API) | see below |
 | Collecting Stage 1 LLM decisions | **paid OpenRouter API access**; model versions may no longer be served | see below |
@@ -160,7 +160,7 @@ The engine uses seeded random-number streams, so re-running Stage 2 with the com
   - configurations and protocols;
   - all Stage 2 analysis outputs used in the paper, including the boundary-corrected contrasts;
   - the manuscript, figures and presentation.
-- **Not in this repository:** the 14 raw per-run Stage 2 files (about 7 GB; three exceed 1.8 GB, above GitHub's file-size limit). The author keeps them, and their SHA-256 checksums are in `docs/stage2_raw_outputs.sha256`. No public archive exists yet. See `docs/DATA_AVAILABILITY.md`.
+- **Not in the Git tree, but on GitHub:** the 14 raw per-run Stage 2 files (about 7 GB; three exceed 1.8 GB, above GitHub's file-size limit for Git) are attached, gzip-compressed (about 0.54 GB), to the release [`stage2-raw-v1`](https://github.com/RabiiDowi/llm-policies-network-diffusion-public/releases/tag/stage2-raw-v1). `./download_stage2_raw.sh` downloads them to their original paths and verifies them against `docs/stage2_raw_outputs.sha256`. See `docs/DATA_AVAILABILITY.md`.
 
 ## Figures
 

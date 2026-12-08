@@ -14,7 +14,7 @@
 
 These files are enough to verify every number in the paper (`paper/scripts/verify_numbers.py`), to regenerate all figures and to rebuild the manuscript.
 
-## Not in the Git repository: raw Stage 2 run files
+## Not in the Git repository: raw Stage 2 run files (GitHub Release)
 
 The per-run outputs of the Stage 2 experiment (27,831,960 runs) total about 7.0 GB in 14 CSV files. Three of the files are between 1.8 and 2.5 GB, far above GitHub's 100 MB per-file limit, so they are not committed. They are needed only for:
 
@@ -52,7 +52,26 @@ The files contain no personal data and no LLM text.
 shasum -a 256 -c docs/stage2_raw_outputs.sha256
 ```
 
-**Archive.** No public archive exists yet. The author keeps the original files unchanged; any deposit (for example on Zenodo, with a DOI) will be made only after a separate decision. When one exists, its DOI will be added here and to the paper.
+**Download (GitHub Release `stage2-raw-v1`).** All 14 files are attached, gzip-compressed, to the release [`stage2-raw-v1`](https://github.com/RabiiDowi/llm-policies-network-diffusion-public/releases/tag/stage2-raw-v1) (about 0.54 GB in total; largest asset 170 MB, below GitHub's 2 GiB limit per release file). Each asset is one CSV, compressed with `gzip -n` (no stored file name or timestamp); its name is the path below `results/` with `/` replaced by `__`, for example `stage2_v2__sensitivity__ic_grid__graph.csv.gz`.
+
+From the repository root:
+
+```bash
+./download_stage2_raw.sh            # all 14 files, about 7.5 GB free disk needed
+./download_stage2_raw.sh primary    # only files whose path contains "primary"
+```
+
+The script downloads each asset, checks it against `docs/stage2_raw_release_assets.sha256`, decompresses it to its original path and checks the result against `docs/stage2_raw_outputs.sha256`. It stops on any mismatch. To do the same by hand:
+
+```bash
+curl -fLO https://github.com/RabiiDowi/llm-policies-network-diffusion-public/releases/download/stage2-raw-v1/stage2_v2__primary_graph.csv.gz
+gzip -dc stage2_v2__primary_graph.csv.gz > results/stage2_v2/primary_graph.csv
+shasum -a 256 -c docs/stage2_raw_outputs.sha256 --ignore-missing
+```
+
+With the files in place, `paper/scripts/boundary_correction.py` and `src/analyze_stage2_v2.py` can be run as described in `README.md`. Alternatively, re-running Stage 2 (`launch_stage2_v2.sh`, no API calls, many CPU-hours) is designed to regenerate the same files; compare them with the same checksums.
+
+**Archive.** No archive with a DOI exists yet. Any deposit (for example on Zenodo) will be made only after a separate decision; its DOI will then be added here and to the paper.
 
 ## What the public repository can and cannot reproduce
 
@@ -70,7 +89,7 @@ shasum -a 256 -c docs/stage2_raw_outputs.sha256
   - recomputing the boundary-variance correction itself (`paper/scripts/boundary_correction.py`);
   - re-running the Stage 2 analysis from individual runs (`src/analyze_stage2_v2.py`).
 
-  Both scripts' outputs are committed.
+  Both scripts' outputs are committed. The raw files are downloadable from the release `stage2-raw-v1` (see above).
 - **Needs paid API access or models that may no longer be served:**
   - collecting new Stage 1 LLM decisions.
 

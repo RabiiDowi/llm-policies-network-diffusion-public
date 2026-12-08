@@ -12,7 +12,7 @@
 | Numerical claims (cross-check) | Every number in the manuscript appears in the corrected report, the generated tables, the protocol, the Stage 1 supplementary outputs, the boundary-correction and prediction summaries, the plotted-data CSVs or the verification output |
 | Generated content | Appendix A prompts, roles, posts and interest pairs, Table B1, Table 7 (corrected), Table 8 (multiple testing) and Table 9 (held-out prediction) are generated at build time from `config/*.yaml`, `reshare_high_low.csv`, `paper/boundary_correction/` and `paper/prediction_analysis/`, so they cannot drift from the sources |
 | Figure data | Built-in assertions in `make_figures.py` reproduce the Shapley share table, the mean-matched Shapley table, the topic-cluster retention counts with boundary-corrected p-values (762/806, 134/136, 75/88), Fig. 4 significance markers (corrected; identical at N = 1,000) and the Stage 1 point estimates behind Fig. 3 |
-| Citations | 32 cited, 32 verified against Crossref, arXiv or JSTOR records. Five are arXiv preprints and are marked as such. The three support problems from the audit (M8a–c) are fixed |
+| Citations | 34 cited, 34 verified against Crossref, arXiv or JSTOR records; all 34 DOI/URL links are clickable and resolved on 8 December 2026. Four are arXiv preprints and are marked as such. The three support problems from the audit (M8a–c) are fixed |
 | Word validation | The skill's OOXML validator passes against the template baseline |
 | Rendering | Microsoft Word → PDF: 31 pages, A4. Visual inspection found no clipping, overflow or broken figures. Captions are left-aligned and kept together after a split Table 8 caption was found and fixed |
 | Word counts | Abstract 247. Main text, Introduction to Conclusion, including captions and tables: about 13,200. Appendices about 1,500. Whole document: about 15,900 |
@@ -67,7 +67,7 @@ Each reference was checked for authors, year, title, venue and DOI against an au
 | 19 | newman2002 | Crossref | 10.1103/PhysRevE.66.016128 | SIR/IC-type spreading maps to bond percolation | Yes |
 | 20 | pastor2001 | Crossref | 10.1103/PhysRevLett.86.3200 | Hubs and vanishing epidemic threshold on scale-free networks | Yes |
 | 21 | kitsak2010 | Crossref | 10.1038/nphys1746 | k-shell location predicts spreading influence | Yes |
-| 22 | feng2025 | arXiv API | arXiv:2502.21037 | Closest measure-then-simulate precedent; LLM agents have lower adoption thresholds than humans; calibrated diffusion simulations | Yes (preprint; checked against the abstract) |
+| 22 | feng2026 | Crossref | 10.1038/s44260-026-00101-2 (npj Complexity, published 6 Nov 2026; earlier preprint arXiv:2502.21037) | Closest measure-then-simulate precedent; LLM agents have lower adoption thresholds than humans; calibrated diffusion simulations | Yes (checked against the abstract) |
 | 23 | argyle2023 | Crossref | 10.1017/pan.2023.2 | LLMs as simulated human samples | Yes |
 | 24 | erdos1959 | Crossref | 10.5486/PMD.1959.6.3-4.12 | The closely related fixed-edge random-graph model (M8c) | Yes |
 | 25 | gilbert1959 | Crossref | 10.1214/aoms/1177706098 | G(n, p) model | Yes |
@@ -77,10 +77,12 @@ Each reference was checked for authors, year, title, venue and DOI against an au
 | 29 | owen2007 | Crossref | 10.1214/07-AOAS122 | Bootstrap for crossed random factors | Yes. Cited as "in the spirit of"; our combination is an additive approximation |
 | 30 | cameron2008 | Crossref | 10.1162/rest.90.3.414 | Inference problems with few clusters | Yes |
 | 31 | holm1979 | JSTOR record (not in Crossref) | JSTOR 4615733 | Holm procedure | Yes |
-| 32 | nosek2018 | Crossref | 10.1073/pnas.1708274114 | Preregistration | Yes |
+| 32 | benjamini1995 | Crossref | 10.1111/j.2517-6161.1995.tb02031.x | Benjamini–Hochberg FDR procedure | Yes |
+| 33 | benjamini2001 | Crossref | 10.1214/aos/1013699998 | Benjamini–Yekutieli FDR under dependence | Yes |
+| 34 | nosek2018 | Crossref | 10.1073/pnas.1708274114 | Preregistration | Yes |
 
 **Items flagged for review**
-- **Preprints.** Five references are preprints, not peer-reviewed: gao2023, tornberg2023, yang2024, li2025 and feng2025. Check before submission whether published versions exist and cite those instead.
+- **Preprints.** Four references are preprints, not peer-reviewed: gao2023, tornberg2023, yang2024 and li2025 (no published versions found on Crossref, 8 December 2026). Feng et al. is now cited in its published version (npj Complexity, 2026).
 - **OASIS author list.** It has 23 authors and is abbreviated to eight plus "et al." Confirm that the target journal allows this.
 - **Crossref quirk.** The Erdős–Rényi DOI was registered retrospectively (issue date 2022 in Crossref); the article itself is from 1959.
 - **Reference style.** The template contains no sample reference list, so the Elsevier numbered style [n] was used. Its style list includes "Els_References" and "Els_ReferencesHeading", which supports a numbered list. Confirm that this matches the professor's expectations.

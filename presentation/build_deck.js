@@ -162,7 +162,7 @@ pres.addSection({ title: "Recap" });
       "Threshold / cascade: Granovetter 1978; Kempe et al. 2003",
       "LLM agents as users: Park; Gao; Törnberg (2023)",
       "Degree placement: Pinheiro & Vasconcelos 2025",
-      "LLM behaviour → diffusion: Feng et al. 2025",
+      "LLM behaviour → diffusion: Feng et al. 2026",
     ]],
     ["3", HEX.coral, "Gap", [
       "LLM behaviour usually stays implicit inside the simulation loop",
